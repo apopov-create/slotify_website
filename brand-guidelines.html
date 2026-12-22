@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slotify Brand Guidelines</title>
+<meta name="claude:search" content="Brand guidelines for Slotify, an online slot game studio. Has a presentation mode and covers the logo, logo animations, a magenta and a green colour version, a glitch version, colours, typography, the Bandit Bunny mascot, a working slot UI kit with a spin button, a game intro screen, casino lobby assets, trade show material and an asset checklist. Dark neon gaming look, like a brand book or style guide.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a loud, confident brand book for a slot studio, finished like a studio deliverable
+   IDEA   the book behaves like the studio's own game: reels lock, speed lines streak, a spin button that really spins
+   PICTURE the animated SLOTIFY lockup (reels dropping into the S) with Dash beside it
+   COLOUR deep ink #0E0B1A ground, hot magenta #FF2D8A leads, acid lime #C6FF3D marks wins; green version swaps the two
+   TYPE   Archivo 900 italic display + Inter text
+   LAYOUT logo poster first, then bands per topic; everything stacks below 600px */
+:root{color-scheme:dark;--ink:#0E0B1A;--bg2:#161126;--bg3:#1F1834;--line:#2E2547;--tx:#F5F2FB;--mu:#A99FC4;--p:#FF2D8A;--a:#C6FF3D;--pp:var(--p);--aa:var(--a);--wm:#fff}
+:root[data-v=green]{--p:#C6FF3D;--a:#FF2D8A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--tx);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-style:italic;font-weight:900;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0}.mu{color:var(--mu)}.w{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px);border-top:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.hd p{max-width:60ch;color:var(--mu)}
+.g{display:grid;gap:16px}.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.lbl{font-size:13px;color:var(--mu)}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{background:var(--bg3);border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--p)}.btn:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.mk{display:block;overflow:hidden}[data-mk]{display:block}[data-mk]>.mk{width:100%;height:auto}.mk rect{fill:var(--p)}.mk .sp polygon{fill:var(--p);opacity:.85}
+.mk .c,.mk .sp polygon{transform-box:fill-box}
+.lk{display:inline-flex;align-items:center;gap:.12em;line-height:1;white-space:nowrap}
+.lk .mk{height:1.05em;width:auto;aspect-ratio:196/130}
+.wm{font:italic 900 1em/1 Archivo,Inter,sans-serif;letter-spacing:-.035em;color:var(--wm);display:inline-block;padding-right:.08em}
+@keyframes drop{0%{transform:translateY(-160%)}100%{transform:none}}
+@keyframes zip{0%{transform:scaleX(0);opacity:0}100%{transform:none}}
+@keyframes wmIn{0%{transform:translateX(-24px);opacity:0;clip-path:inset(0 100% 0 0)}100%{transform:none;opacity:1;clip-path:inset(0 0 0 0)}}
+.reel .c,.run .c{animation:drop .85s cubic-bezier(.2,1.35,.4,1) both}
+.reel .c2,.run .c2{animation-delay:.12s}.reel .c3,.run .c3{animation-delay:.24s}
+.reel .sp polygon,.run .sp polygon{transform-origin:100% 50%;animation:zip .45s .55s ease-out both}
+.reel .wm,.run .wm{animation:wmIn .6s .4s cubic-bezier(.2,.9,.3,1) both}
+.tile,.stage,.grid>div{container-type:inline-size}
+.tile .lk,.stage .lk{font-size:min(1em,13cqw)}
+.t-stack .lk{font-size:min(1em,20cqw)}
+.dont .tile .lk{font-size:min(1em,10cqw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
+.nav .lk{font-size:22px;flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+.links a{flex:none;color:var(--mu);text-decoration:none;font-size:14px;font-weight:500;padding:8px 10px;border-radius:8px}
+.links a:hover{color:var(--tx);background:var(--bg3)}
+.seg{display:flex;flex:none;background:var(--bg3);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;min-height:36px;display:flex;align-items:center;gap:6px;color:var(--mu)}
+.seg button[aria-pressed=true]{background:var(--tx);color:var(--ink)}
+.seg i{width:10px;height:10px;border-radius:50%;display:block}
+.pbtn{flex:none;border:0;background:var(--p);color:var(--ink);border-radius:999px;padding:0 16px;font:700 13px Inter;min-height:38px;display:flex;gap:7px;align-items:center}
+.pbtn svg{width:12px;height:12px;fill:currentColor}
+html.pres{scroll-snap-type:y proximity;scroll-padding-top:0}
+html.pres .nav{display:none}
+html.pres .hero,html.pres .band{min-height:100svh;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start}
+html.pres .hero>.w,html.pres .band>.w{width:100%}
+.hud{position:fixed;right:16px;bottom:16px;z-index:30;display:none;gap:6px;align-items:center;background:color-mix(in srgb,var(--ink) 88%,transparent);border:1px solid var(--line);border-radius:999px;padding:5px;backdrop-filter:blur(8px)}
+html.pres .hud{display:flex}
+.hud button{width:42px;height:42px;border-radius:50%;border:0;background:var(--bg3);font:700 16px Inter}
+.hud #hEx{width:auto;padding:0 16px;font-size:13px;border-radius:999px}
+.hud span{font:700 13px Inter;padding:0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:720px){.nav{flex-wrap:wrap}.links{order:3;flex-basis:100%}.nav .lk{margin-right:auto}}
+</style>
+<nav class="nav">
+  <a class="lk" data-lk href="index.html" aria-label="Back to slotify.com" style="text-decoration:none"></a>
+  <div class="links">
+    <a href="#brand">Brand</a><a href="#logo">Logo</a><a href="#versions">Versions</a><a href="#motion">Motion</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#elements">Elements</a><a href="#mascot">Mascot</a><a href="#ui">Game UI</a><a href="#intro">Intro</a><a href="#lobby">Lobby</a><a href="#expo">Expo</a><a href="#assets">Assets</a>
+  </div>
+  <div class="seg" role="group" aria-label="Brand colour version">
+    <button data-setv="magenta" aria-pressed="true"><i style="background:#FF2D8A"></i>Magenta</button>
+    <button data-setv="green" aria-pressed="false"><i style="background:#C6FF3D"></i>Green</button>
+  </div>
+  <button class="pbtn" id="pres" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg>Present</button>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(32px,5vw,64px);background:radial-gradient(80% 70% at 85% 60%,color-mix(in srgb,var(--p) 28%,transparent),transparent 70%),var(--ink)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .w>div:first-child{container-type:inline-size}.hero .big{font-size:min(clamp(46px,8.4vw,112px),15cqw)}
+.hero .tag{font:italic 800 clamp(18px,2.2vw,26px)/1.2 Archivo,sans-serif;margin-top:28px;letter-spacing:.01em}
+.hero .tag b{color:var(--a)}
+.hero .sub{color:var(--mu);margin-top:12px;max-width:52ch}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;align-items:center}
+.meta{display:grid;grid-template-columns:repeat(3,auto);gap:4px 28px;margin-top:40px;font-size:14px;justify-content:start}
+.meta b{display:block;font-size:15px}
+.bun{position:relative;justify-self:center;width:min(100%,380px)}
+.bun::before{content:"";position:absolute;inset:18% 4% 0;border-radius:50%;background:var(--p);opacity:.9}
+.bun img{position:relative;display:block;width:100%;border-radius:0 0 50% 50%/0 0 30% 30%;-webkit-mask-image:radial-gradient(75% 80% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(75% 80% at 50% 50%,#000 60%,transparent 100%)}
+.bars-bg{position:absolute;inset:0;pointer-events:none;opacity:.07;background:repeating-linear-gradient(104deg,transparent 0 60px,var(--p) 60px 120px,transparent 120px 150px)}
+@media(max-width:700px){.hero .w{grid-template-columns:1fr}.bun{width:min(70%,280px)}.meta{grid-template-columns:repeat(2,auto)}}
+</style>
+<header class="hero">
+  <div class="bars-bg"></div>
+  <div class="w">
+    <div>
+      <div class="lk big reel" id="heroLk">
+        <svg class="mk" id="mkSrc" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg>
+        <span class="wm">SLOTIFY</span>
+      </div>
+      <p class="tag">Fast. Modern. <b>Made to stand out.</b></p>
+      <p class="sub">Brand guidelines for Slotify, a next‑gen online slot game studio. Everything a partner, designer, developer or expo crew needs to use the brand right.</p>
+      <div class="row"><button class="btn" data-replay="heroLk">Replay logo animation</button><span class="lbl">Switch Magenta / Green at the top to see the whole book in either version.</span></div>
+      <div class="meta"><div><span class="lbl">Version</span><b>1.0</b></div><div><span class="lbl">Date</span><b>December 2026</b></div><div><span class="lbl">Owner</span><b>Slotify Brand Team</b></div></div>
+    </div>
+    <div class="bun"><img src="img/dash-peace.webp" alt="Dash, the Bandit Bunny: a magenta bunny in Ink and Print style with a black hoodie and lime sneakers"></div>
+  </div>
+</header>
+
+<style>
+.ess{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ess .card h3{color:var(--p);font-size:30px;margin-bottom:10px}
+.pos{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);margin-top:16px}
+.pos blockquote{margin:0;font:italic 800 clamp(22px,2.6vw,30px)/1.2 Archivo,sans-serif;letter-spacing:-.01em}
+.sl{display:grid;gap:14px}
+.sl div{display:grid;grid-template-columns:7em minmax(0,1fr) 7em;gap:10px;align-items:center;font-size:14px}
+.sl div span:last-child{text-align:right}
+.sl i{height:8px;border-radius:9px;background:var(--bg3);position:relative}
+.sl i::after{content:"";position:absolute;top:50%;left:var(--x);width:18px;height:18px;border-radius:50%;background:var(--p);transform:translate(-50%,-50%);box-shadow:0 0 0 4px var(--ink)}
+.tov{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.tov .card p{font:italic 800 20px/1.25 Archivo,sans-serif;margin:6px 0 10px}
+.ok{color:var(--a)}.no{color:#FF6B6B}
+@media(max-width:800px){.hd,.ess,.pos,.tov{grid-template-columns:1fr}}
+@media(max-width:420px){.sl div{grid-template-columns:5.5em minmax(0,1fr) 5.5em;font-size:13px}}
+</style>
+<section class="band" id="brand"><div class="w">
+  <div class="hd"><h2>A slot studio that moves like a game</h2><p>Slotify makes fast, bold, mobile‑first slot games. The brand is built on three ideas that every asset should carry. If a design doesn't feel like at least one of them, it isn't Slotify.</p></div>
+  <div class="g ess">
+    <div class="card"><h3>Fast</h3><p class="mu">Speed lines, italic type, snappy motion. Our games load quick and feel sharp, and the brand looks like it.</p></div>
+    <div class="card"><h3>Modern</h3><p class="mu">Flat shapes, one hot colour, lots of dark space. No gold, no diamonds, no cherries on the brand itself.</p></div>
+    <div class="card"><h3>Made to stand out</h3><p class="mu">Confident and a little cheeky. We win players' attention in a crowded lobby, and never promise them money.</p></div>
+  </div>
+  <div class="g pos">
+    <div class="card"><span class="lbl">Positioning</span><blockquote style="margin-top:10px">For casino operators who want their lobby to feel new, Slotify is the studio whose games stand out at a glance and keep players spinning.</blockquote></div>
+    <div class="card sl"><span class="lbl">Personality</span>
+      <div><span>Cheeky</span><i style="--x:28%"></i><span>Serious</span></div>
+      <div><span>Loud</span><i style="--x:22%"></i><span>Quiet</span></div>
+      <div><span>Modern</span><i style="--x:12%"></i><span>Classic</span></div>
+      <div><span>Playful</span><i style="--x:35%"></i><span>Corporate</span></div>
+      <div><span>Simple</span><i style="--x:30%"></i><span>Ornate</span></div>
+    </div>
+  </div>
+  <h3 style="margin:40px 0 4px">Tone of voice</h3><p class="mu">Short, punchy, a wink when it fits. Write like a friend who's good at games, not like a bank.</p>
+  <div class="g tov">
+    <div class="card"><span class="lbl ok">Do</span><p>Play it bold.</p><span class="lbl">Short, one idea, about the game, not the outcome.</span></div>
+    <div class="card"><span class="lbl no">Don't</span><p>Experience unparalleled next‑level gaming excellence.</p><span class="lbl">Empty adjectives say nothing.</span></div>
+    <div class="card"><span class="lbl ok">Do</span><p>Dash just dropped a new game.</p><span class="lbl">Let the mascot carry news.</span></div>
+    <div class="card"><span class="lbl no">Don't</span><p>Win big, guaranteed!</p><span class="lbl">Never promise wins. It breaks responsible‑gaming rules in most markets.</span></div>
+    <div class="card"><span class="lbl ok">Do</span><p>New game. Same attitude.</p><span class="lbl">Brand voice on every release, no claims.</span></div>
+    <div class="card"><span class="lbl no">Don't</span><p>Spin faster, win more.</p><span class="lbl">Speed and spin count are regulated; turbo isn't certified in every market.</span></div>
+  </div>
+</div></section>
+
+<style>
+.lg{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tile{border-radius:18px;border:1px solid var(--line);display:grid;place-items:center;padding:clamp(24px,4vw,48px) 16px;position:relative;min-height:200px;overflow:hidden}
+.tile .cap{position:absolute;left:16px;bottom:12px;font-size:13px;color:var(--mu)}
+.t-main{grid-column:span 4;background:var(--bg2);font-size:clamp(40px,6vw,84px)}
+.t-mark{grid-column:span 2;background:var(--bg2)}.t-mark [data-mk]{width:166px}
+.t-stack{grid-column:span 2;background:var(--bg2);font-size:40px}
+.t-stack .lk{flex-direction:column;gap:.15em}.t-stack .lk .mk{height:1.9em}
+.t-wm{grid-column:span 2;background:var(--bg2);font-size:clamp(34px,4vw,48px)}
+.t-app{grid-column:span 2;background:var(--bg2)}
+.app{width:120px;height:120px;border-radius:28px;background:var(--pp);display:grid;place-items:center;--p:var(--ink)}
+.app [data-mk]{width:86px}
+.cs{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-top:16px}
+.clear{position:relative;padding:min(44px,8cqw);border:1.5px dashed color-mix(in srgb,var(--a) 70%,transparent);border-radius:6px;font-size:clamp(32px,5vw,58px);display:inline-block;max-width:100%}
+.clear::before,.clear::after{content:"x";position:absolute;font:600 14px Inter;color:var(--a)}
+.clear::before{left:16px;top:50%;transform:translateY(-50%)}.clear::after{top:12px;left:50%}
+.specs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.specs li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:15px}
+.specs li b{font-weight:600}
+.dont{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+.dont .tile{min-height:150px;font-size:30px}
+.dont .tile::after{content:"✕";position:absolute;top:10px;right:14px;color:#FF6B6B;font:700 18px Inter}
+@media(max-width:900px){.lg{grid-template-columns:repeat(2,minmax(0,1fr))}.t-main{grid-column:span 2}.t-mark,.t-stack,.t-wm,.t-app{grid-column:span 1}.cs{grid-template-columns:1fr}.dont{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.t-stack{font-size:28px}.t-wm{font-size:26px}.t-mark [data-mk]{width:108px}.app{width:90px;height:90px;border-radius:22px}.app [data-mk]{width:64px}.dont .tile{font-size:20px}}
+</style>
+<section class="band" id="logo"><div class="w">
+  <div class="hd"><h2>The logo: three reels that lock into an S</h2><p>The mark is three slanted reel bars, offset like a slot mid‑spin, that read as an S. Speed lines trail on the left. The wordmark is Archivo Black Italic, tightened. Use the lockup by default; use the mark alone only where the name is already visible or the space is square.</p></div>
+  <div class="g lg">
+    <div class="tile t-main"><div class="lk" data-lk></div><span class="cap">Primary lockup</span></div>
+    <div class="tile t-mark"><div data-mk></div><span class="cap">Mark (short logo)</span></div>
+    <div class="tile t-stack"><div class="lk" data-lk></div><span class="cap">Stacked lockup</span></div>
+    <div class="tile t-wm"><span class="wm">SLOTIFY</span><span class="cap">Wordmark only</span></div>
+    <div class="tile t-app"><div class="app"><div data-mk></div></div><span class="cap">App icon / favicon</span></div>
+  </div>
+  <div class="g cs">
+    <div class="tile" style="background:var(--bg2)"><div class="clear"><div class="lk" data-lk></div></div><span class="cap">Clear space: x = width of one reel bar, on every side</span></div>
+    <div class="card"><h3 style="margin-bottom:16px">Logo specs</h3><ul class="specs">
+      <li><span class="mu">Clear space</span><b>1x on all sides (x = one bar's width)</b></li>
+      <li><span class="mu">Min. lockup</span><b>96 px wide on screen · 25 mm in print</b></li>
+      <li><span class="mu">Min. mark</span><b>20 px · 8 mm (drop speed lines below 32 px)</b></li>
+      <li><span class="mu">Bar angle</span><b>14° italic, same as the wordmark</b></li>
+      <li><span class="mu">Mark : text</span><b>Mark height = 1.05 × cap height</b></li>
+      <li><span class="mu">Files</span><b>SVG master, PNG @1x/2x/4x, EPS for print</b></li>
+    </ul></div>
+  </div>
+  <h3 style="margin:40px 0 4px">Don't</h3><p class="mu">The logo is only ever used as drawn, in brand colours, on a calm background.</p>
+  <div class="g dont">
+    <div class="tile" style="background:var(--bg2)"><div class="lk" data-lk style="transform:scaleX(1.5)"></div><span class="cap">Don't stretch</span></div>
+    <div class="tile" style="background:var(--bg2);--p:#3B82F6"><div class="lk" data-lk></div><span class="cap">Don't recolour</span></div>
+    <div class="tile" style="background:var(--bg2)"><div class="lk" data-lk style="transform:rotate(-12deg)"></div><span class="cap">Don't rotate</span></div>
+    <div class="tile" style="background:#FF5FA5"><div class="lk" data-lk></div><span class="cap" style="color:#3a0c22">Don't use low contrast</span></div>
+    <div class="tile" style="background:var(--bg2)"><div class="lk" data-lk style="filter:drop-shadow(4px 6px 0 #FFD400)"></div><span class="cap">Don't add effects</span></div>
+    <div class="tile" style="background:var(--bg2)"><div class="lk" style="gap:.6em"><div data-mk style="width:1.6em"></div><span class="wm" style="font-style:normal;font-weight:500">Slotify</span></div><span class="cap">Don't change the font or spacing</span></div>
+  </div>
+</div></section>
+
+<style>
+.ver{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ver .tile{font-size:clamp(30px,3.4vw,44px);min-height:190px}
+.v-mag{background:var(--ink);--p:#FF2D8A}
+.v-grn{background:var(--ink);--p:#C6FF3D}
+.v-onm{background:#FF2D8A;--p:var(--ink);--wm:var(--ink)}
+.v-ong{background:#C6FF3D;--p:var(--ink);--wm:var(--ink)}
+.v-w{background:#232323;--p:#fff}
+.v-b{background:#F2F2F2;--p:#0E0B1A;--wm:#0E0B1A}
+.v-light{background:#F2F2F2;--wm:#0E0B1A}
+.v-light.mag{--p:#FF2D8A}.v-light.grn{--p:#0E0B1A}
+.ver .cap{color:var(--mu)}.v-onm .cap,.v-ong .cap,.v-b .cap,.v-light .cap{color:#4a4458}
+.gl{position:relative;display:inline-block}
+.gl .g1,.gl .g2{position:absolute;inset:0;pointer-events:none}
+.gl .g1{--p:#C6FF3D;--wm:#C6FF3D;animation:gx 2.6s steps(1) infinite}
+.gl .g2{--p:#5EF2FF;--wm:#5EF2FF;animation:gx 2.6s steps(1) infinite reverse;mix-blend-mode:screen}
+.gl .base{animation:gj 2.6s steps(1) infinite}
+@keyframes gx{0%{clip-path:inset(12% 0 70% 0);transform:translate(-7px,0)}8%{clip-path:inset(62% 0 14% 0);transform:translate(6px,0)}16%{clip-path:inset(36% 0 42% 0);transform:translate(-4px,0)}24%{clip-path:inset(82% 0 2% 0);transform:translate(8px,0)}32%,100%{clip-path:inset(50% 0 50% 0);transform:none}}
+@keyframes gj{0%{transform:translate(2px,0)}8%{transform:translate(-2px,0)}16%,100%{transform:none}}
+.gwrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);margin-top:16px}
+.gwrap .tile{font-size:clamp(36px,5.5vw,70px);background:#07050D;min-height:260px}
+.rules{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--mu)}
+.rules b{color:var(--tx)}
+@media(max-width:900px){.ver{grid-template-columns:repeat(2,minmax(0,1fr))}.gwrap{grid-template-columns:1fr}}
+@media(max-width:520px){.ver{grid-template-columns:1fr}}
+</style>
+<section class="band" id="versions"><div class="w">
+  <div class="hd"><h2>Magenta, Green and Glitch</h2><p>Magenta is the primary brand. Green is a full alternative that swaps magenta and acid lime: pick one per market or campaign, never mix both as the lead in the same piece. Glitch is a motion and campaign treatment, not a separate logo.</p></div>
+  <div class="g ver">
+    <div class="tile v-mag"><div class="lk" data-lk></div><span class="cap">Magenta · primary, on Deep Ink</span></div>
+    <div class="tile v-grn"><div class="lk" data-lk></div><span class="cap">Green · alternative, on Deep Ink</span></div>
+    <div class="tile v-w"><div class="lk" data-lk></div><span class="cap">Mono white · one‑colour lobbies, emboss</span></div>
+    <div class="tile v-onm"><div class="lk" data-lk></div><span class="cap">Ink on Magenta</span></div>
+    <div class="tile v-ong"><div class="lk" data-lk></div><span class="cap">Ink on Green</span></div>
+    <div class="tile v-light mag"><div class="lk" data-lk></div><span class="cap">On light grounds (Magenta)</span></div>
+    <div class="tile v-light grn"><div class="lk" data-lk></div><span class="cap">On light grounds (Green: mark goes ink, lime fails on white)</span></div>
+    <div class="tile v-b"><div class="lk" data-lk></div><span class="cap">Mono black · print, fax, legal</span></div>
+    <div class="tile v-mag" style="background:linear-gradient(120deg,#3A0E5C,#0E0B1A)"><div class="lk" data-lk></div><span class="cap">On game art: add a dark scrim behind</span></div>
+  </div>
+  <div class="g gwrap">
+    <div class="tile"><div class="gl" data-gl></div><span class="cap">Glitch version · live</span></div>
+    <div class="card"><h3 style="margin-bottom:14px">Glitch rules</h3><ol class="rules">
+      <li><b>Motion only.</b> Use it in intros, trailers, social and expo screens. Never in lobby tiles or print.</li>
+      <li><b>Short bursts.</b> 0.3–0.6 s of glitch, then the clean logo holds for at least 2 s.</li>
+      <li><b>Three channels:</b> brand colour base, lime and cyan #5EF2FF slices, sliced horizontally.</li>
+      <li><b>Always end clean.</b> The last frame is the normal lockup.</li>
+      <li><b>Accessibility:</b> no more than 3 flashes per second; turn it off for reduced‑motion users.</li>
+    </ol></div>
+  </div>
+</div></section>
+
+<style>
+.mo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stage{background:#07050D;border-radius:14px;height:200px;display:grid;place-items:center;font-size:clamp(34px,4.6vw,56px);overflow:hidden;margin-bottom:16px}
+.mo .card .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.mo dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:10px 0 0;font-size:14px}
+.mo dt{color:var(--mu)}.mo dd{margin:0}
+.lk.dash{animation:dash .75s cubic-bezier(.15,.9,.25,1) both}
+.lk.dash .sp polygon{transform-origin:100% 50%;animation:stretch 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes dash{0%{transform:translateX(-70%) skewX(-24deg);opacity:0}55%{transform:translateX(5%) skewX(6deg);opacity:1}100%{transform:none}}
+@keyframes stretch{0%{transform:scaleX(4)}100%{transform:none}}
+.lk.neon .mk rect,.lk.neon .sp polygon{fill:none;stroke:var(--p);stroke-width:5}
+.lk.neon .wm{color:transparent;-webkit-text-stroke:2px var(--p);text-shadow:0 0 22px color-mix(in srgb,var(--p) 70%,transparent)}
+.lk.neon.on{animation:flick 1.6s linear both}
+@keyframes flick{0%,8%,14%,30%{opacity:.15}4%,11%,18%,100%{opacity:1}}
+@media(max-width:800px){.mo{grid-template-columns:1fr}}
+</style>
+<section class="band" id="motion"><div class="w">
+  <div class="hd"><h2>Logo in motion</h2><p>Four approved animations. Reel Lock is the default and opens every game. Hit Replay to watch each one. Hand these specs to the motion designer; deliver them as Lottie (JSON), MP4 and WebM with alpha.</p></div>
+  <div class="g mo">
+    <div class="card"><div class="stage"><div class="lk reel" data-lk id="a1"></div></div>
+      <div class="row"><h3>1. Reel Lock (default)</h3><button class="btn" data-replay="a1">Replay</button></div>
+      <p class="mu">The three bars drop in like reels, overshoot and lock, staggered left to right. Speed lines snap out, then the wordmark wipes in.</p>
+      <dl><dt>Length</dt><dd>1.2 s</dd><dt>Easing</dt><dd>Back‑out (overshoot ~8%)</dd><dt>Stagger</dt><dd>120 ms per reel</dd><dt>Sound</dt><dd>Three soft reel "clunks" + one whoosh</dd><dt>Use</dt><dd>Game intro, website load, video sting</dd></dl></div>
+    <div class="card"><div class="stage"><div class="lk" data-lk id="a2"></div></div>
+      <div class="row"><h3>2. Speed Dash</h3><button class="btn" data-replay="a2" data-cls="dash">Replay</button></div>
+      <p class="mu">The whole lockup races in from the left, leaning hard, then rights itself. Speed lines start long and pull back.</p>
+      <dl><dt>Length</dt><dd>0.75 s</dd><dt>Easing</dt><dd>Expo‑out</dd><dt>Use</dt><dd>Social cutdowns, transitions, trailers</dd></dl></div>
+    <div class="card"><div class="stage"><div class="gl" data-gl></div></div>
+      <div class="row"><h3>3. Glitch</h3><span class="lbl">Loops here for preview</span></div>
+      <p class="mu">Horizontal slices jump in lime and cyan for a beat, then the clean logo holds. Pair with a digital crackle.</p>
+      <dl><dt>Length</dt><dd>0.4 s burst, then 2 s hold</dd><dt>Use</dt><dd>Expo LED walls, streams, campaign teasers</dd></dl></div>
+    <div class="card"><div class="stage"><div class="lk neon on" data-lk id="a4"></div></div>
+      <div class="row"><h3>4. Neon Flicker</h3><button class="btn" data-replay="a4" data-cls="neon on">Replay</button></div>
+      <p class="mu">The outline version switches on like a neon tube: two stutters, then full glow. Matches the physical neon sign at the booth.</p>
+      <dl><dt>Length</dt><dd>1.6 s</dd><dt>Use</dt><dd>Booth screens, night‑themed games, events</dd></dl></div>
+  </div>
+</div></section>
+
+<style>
+.sw{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chip{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);text-align:left;padding:0;width:100%}
+.chip .c{height:130px;display:flex;align-items:flex-end;padding:12px;font:italic 900 22px Archivo}
+.chip .t{padding:14px 16px;display:grid;gap:2px;font-size:14px}
+.chip .t b{font-size:16px}
+.chip .t span{color:var(--mu)}
+.chip .t em{font-style:normal;color:var(--a);font-size:13px;min-height:1.2em}
+.ratio{display:flex;height:56px;border-radius:14px;overflow:hidden;margin-top:16px;font:600 13px Inter}
+.ratio div{display:flex;align-items:center;padding-left:12px;white-space:nowrap;overflow:hidden}
+.fn{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:16px}
+.fn .card{display:flex;gap:12px;align-items:center;padding:14px 16px}
+.fn i{width:36px;height:36px;border-radius:10px;flex:none}
+.fn div{font-size:14px}.fn b{display:block}
+.tok{margin-top:16px;position:relative}
+.tok pre{margin:0;background:#07050D;border:1px solid var(--line);border-radius:14px;padding:18px;font:13px/1.6 ui-monospace,Menlo,monospace;color:#d8d0ee;overflow-x:auto}
+.tok .btn{position:absolute;top:10px;right:10px}
+@media(max-width:900px){.sw,.fn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="colour"><div class="w">
+  <div class="hd"><h2>One hot colour on deep ink</h2><p>Competitor lobbies are red, gold, black and white. Hot magenta appears in none of them, so a Slotify tile is the first thing a player sees. Acid lime is the win colour: small doses only. Click a swatch to copy its HEX.</p></div>
+  <div class="g sw" id="sw"></div>
+  <div class="ratio" aria-label="Colour proportions"><div style="flex:60;background:#0E0B1A;color:#A99FC4;border:1px solid var(--line);border-radius:14px 0 0 14px">Deep Ink 60%</div><div style="flex:22;background:var(--p);color:var(--ink)">Lead 22%</div><div style="flex:12;background:#fff;color:var(--ink)">White 12%</div><div style="flex:6;background:var(--a);color:var(--ink)">6%</div></div>
+  <p class="lbl" style="margin-top:8px">Proportions in a typical layout. Body text on Magenta or Lime is always Deep Ink, never white.</p>
+  <h3 style="margin:36px 0 0">Functional colours for game UI</h3>
+  <div class="g fn">
+    <div class="card"><i style="background:#C6FF3D"></i><div><b>Win #C6FF3D</b><span class="mu">Win amounts, paylines</span></div></div>
+    <div class="card"><i style="background:#FFB020"></i><div><b>Warn #FFB020</b><span class="mu">Low balance, limits</span></div></div>
+    <div class="card"><i style="background:#FF4D5E"></i><div><b>Error #FF4D5E</b><span class="mu">Connection, errors</span></div></div>
+    <div class="card"><i style="background:#5EF2FF"></i><div><b>Info #5EF2FF</b><span class="mu">Glitch, free spins</span></div></div>
+  </div>
+  <div class="tok"><button class="btn" data-copytok>Copy tokens</button><pre id="tok">/* Slotify design tokens · CSS */
+:root {
+  --slotify-magenta: #FF2D8A;  /* rgb(255,45,138)  lead (Magenta version) */
+  --slotify-ink:     #0E0B1A;  /* rgb(14,11,26)    background */
+  --slotify-ink-2:   #161126;  /* panels */
+  --slotify-ink-3:   #1F1834;  /* raised controls */
+  --slotify-white:   #FFFFFF;
+  --slotify-lime:    #C6FF3D;  /* rgb(198,255,61)  win / lead (Green version) */
+  --slotify-cyan:    #5EF2FF;  /* glitch, free spins */
+  --slotify-warn:    #FFB020;
+  --slotify-error:   #FF4D5E;
+  --slotify-radius:  18px;
+  --slotify-font-display: "Archivo", sans-serif;   /* 900 italic */
+  --slotify-font-text:    "Inter", sans-serif;
+}</pre></div>
+</div></section>
+
+<style>
+.ty{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.spec{font:italic 900 clamp(72px,12vw,150px)/.9 Archivo;letter-spacing:-.04em;color:var(--p)}
+.spec2{font:600 clamp(60px,9vw,110px)/.9 Inter;letter-spacing:-.04em}
+.scale{display:grid;gap:18px;margin-top:16px}
+.scale div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:16px}
+.scale .lbl{line-height:1.3}
+.nums{font:700 34px Inter;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+@media(max-width:800px){.ty{grid-template-columns:1fr}.scale div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="type"><div class="w">
+  <div class="hd"><h2>Two typefaces, both free</h2><p>Archivo in Black Italic carries every headline, the wordmark and in‑game callouts. Inter does everything else, from body copy to bet amounts. Both are on Google Fonts under the Open Font License, so they're free for games and print.</p></div>
+  <div class="g ty">
+    <div class="card"><div class="spec">Aa</div><h3 style="margin-top:14px">Archivo · 900 Italic</h3><p class="mu">Headlines, wordmark, game titles, in‑game callouts. Tight tracking (−2.5% to −4%). Uppercase for callouts only.</p></div>
+    <div class="card"><div class="spec2">Aa</div><h3 style="margin-top:14px;font-style:normal;font-family:Inter;font-weight:700">Inter · 400 / 600 / 700</h3><p class="mu">Body, UI labels, legal, numbers. Turn on tabular figures for balances and bets so digits don't jump.</p></div>
+  </div>
+  <div class="scale">
+    <div><span class="lbl">Display<br>Archivo 900i · 72–150</span><span style="font:italic 900 clamp(40px,6vw,72px)/1 Archivo;letter-spacing:-.03em">BANDIT HEIST</span></div>
+    <div><span class="lbl">Headline<br>Archivo 900i · 32–52</span><span style="font:italic 900 clamp(28px,3.6vw,44px)/1.05 Archivo;letter-spacing:-.025em">Dash is back</span></div>
+    <div><span class="lbl">Body<br>Inter 400 · 16–17</span><span>Bandit Heist is a 5×3 video slot with cascading wins, sticky wilds and a free‑spins heist round.</span></div>
+    <div><span class="lbl">Numbers<br>Inter 700 tabular</span><span class="nums">€ 1,284.50</span></div>
+    <div><span class="lbl">Label<br>Inter 600 · 13</span><span style="font:600 13px Inter">Total bet · Balance · Paytable</span></div>
+  </div>
+</div></section>
+
+<style>
+.el{grid-template-columns:repeat(4,minmax(0,1fr))}
+.el .vis{height:140px;border-radius:12px;background:#07050D;margin-bottom:14px;position:relative;overflow:hidden;display:grid;place-items:center}
+.speed i{position:absolute;height:6px;border-radius:6px;background:linear-gradient(90deg,transparent,var(--p));right:22%}
+.payl{position:absolute;left:0;right:0;top:50%;height:4px;background:var(--a);box-shadow:0 0 14px var(--a)}
+.pbars{display:flex;gap:10px;transform:skewX(-14deg)}
+.pbars b{width:30px;height:100px;border-radius:12px;background:var(--p);display:block}
+.pat{position:absolute;inset:0;background:repeating-linear-gradient(104deg,var(--p) 0 18px,transparent 18px 34px);opacity:.9;-webkit-mask-image:linear-gradient(90deg,#000,transparent);mask-image:linear-gradient(90deg,#000,transparent)}
+.slices{font:italic 900 44px Archivo;color:var(--p);position:relative}
+.slices span{position:absolute;inset:0;color:#5EF2FF;clip-path:inset(30% 0 50% 0);transform:translateX(6px)}
+.slices em{position:absolute;inset:0;font-style:inherit;color:var(--a);clip-path:inset(65% 0 15% 0);transform:translateX(-7px)}
+.ico{display:flex;gap:14px}
+.ico svg{width:38px;height:38px;fill:none;stroke:var(--tx);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.el{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.el{grid-template-columns:1fr}}
+</style>
+<section class="band" id="elements"><div class="w">
+  <div class="hd"><h2>Graphic elements</h2><p>A small kit, taken straight from the logo. Use one or two per layout; they add speed and structure without competing with game art.</p></div>
+  <div class="g el">
+    <div class="card"><div class="vis speed"><i style="top:38%;width:46%"></i><i style="top:52%;width:64%"></i><i style="top:66%;width:38%"></i><div data-mk style="width:90px;position:relative;left:22%"></div></div><h3>Speed lines</h3><p class="mu">Always trail to the left. Taper to nothing. Max three.</p></div>
+    <div class="card"><div class="vis"><div class="pbars"><b></b><b style="height:60px;align-self:flex-end"></b><b style="height:80px"></b></div><div class="payl"></div></div><h3>The payline</h3><p class="mu">A single lime line through reel bars. Marks wins, CTAs and dividers.</p></div>
+    <div class="card"><div class="vis"><div class="pat"></div></div><h3>Reel stripe pattern</h3><p class="mu">14° stripes at the bar's width. Backgrounds, packaging, booth walls.</p></div>
+    <div class="card"><div class="vis"><div class="slices">NEW<span>NEW</span><em>NEW</em></div></div><h3>Glitch slices</h3><p class="mu">For campaign headlines and motion. Never on small text.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px;display:flex;gap:24px;align-items:center;flex-wrap:wrap"><div class="ico" aria-hidden="true">
+    <svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg>
+    <svg viewBox="0 0 40 40"><path d="M22 5 9 23h10l-2 12 14-19H21z"/></svg>
+    <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M16 14v12l10-6z"/></svg>
+    <svg viewBox="0 0 40 40"><path d="M6 20h28M20 6v28"/></svg>
+    <svg viewBox="0 0 40 40"><path d="M8 13h24M8 20h24M8 27h24"/></svg>
+    <svg viewBox="0 0 40 40"><path d="M11 17v6h5l7 6V11l-7 6z"/><path d="M28 15a7 7 0 0 1 0 10"/></svg>
+  </div><div style="flex:1;min-width:220px"><h3>Icons</h3><p class="mu">2.6 px rounded stroke on a 40 px grid, no fills, white on ink. Spin, turbo, autoplay, bet, menu, sound.</p></div></div>
+</div></section>
+
+<style>
+.ma{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:stretch}
+.ma .hero-b{background:radial-gradient(60% 50% at 50% 60%,color-mix(in srgb,#FF2D8A 55%,transparent),transparent 75%),#07050D;border-radius:18px;display:grid;place-items:end center;overflow:hidden;min-height:360px}
+.ma .hero-b img{width:min(100%,340px);display:block}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.facts div{border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.facts span{display:block;font-size:13px;color:var(--mu)}
+.strip{border-radius:18px;overflow:hidden;margin-top:16px;background:#0b0816}
+.strip img{display:block;width:100%}
+.mdo{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.mdo ul{margin:8px 0 0;padding-left:18px;color:var(--mu);display:grid;gap:6px}
+@media(max-width:800px){.ma,.mdo{grid-template-columns:1fr}}
+@media(max-width:460px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band" id="mascot"><div class="w">
+  <div class="hd"><h2>Dash, the Bandit Bunny</h2><p>Slot machines are "one‑armed bandits". Dash is the cheeky modern take: a quick, sneaker‑loving trickster in Ink &amp; Print style who steals the spotlight and nothing else. He fronts the website, expo, social and merch, and appears in Slotify games.</p></div>
+  <div class="g ma">
+    <div class="hero-b"><img src="img/dash-peace.webp" alt="Dash front view"></div>
+    <div class="card"><h3>Character card</h3>
+      <div class="facts">
+        <div><span>Name</span>Dash, the Bandit Bunny</div>
+        <div><span>Role</span>Studio host and character in Slotify games</div>
+        <div><span>Look</span>Bent ear, smirk, black Slotify hoodie, lime sneakers, cream sticker border</div>
+        <div><span>Personality</span>Cheeky, quick, confident, never mean</div>
+        <div><span>Catchphrase</span>"Blink and you’ll miss me."</div>
+        <div><span>Signature move</span>Peace sign, paw in pocket, double sneaker tap</div>
+      </div>
+      <p class="lbl" style="margin-top:20px">Expressions: smirk (default), wink, deadpan, surprised, laughing, scheming, proud. Full rules in the Dash character bible.</p>
+    </div>
+  </div>
+  <div class="strip"><img src="img/bunny-poses.webp" alt="Dash poses: peace sign, arms crossed, lever pull, fists up, wink and point"></div>
+  <div class="g mdo">
+    <div class="card"><span class="lbl ok">Do</span><ul><li>Keep the seven fixed features: bent ear, smirk, buck teeth, mask, hoodie with S, lime sneakers, sticker border.</li><li>Pose him around levers, spins and the logo.</li><li>Use the flat 2D version under 120 px (stickers, emoji, favicons).</li><li>In the Green version his fur stays magenta; only the hoodie print and sneakers follow the brand.</li></ul></div>
+    <div class="card"><span class="lbl no">Don't</span><ul><li>Show him holding cash, cards, coins or anything that promises money.</li><li>Aim him at kids: no school, toys‑only or cartoon‑network styling. Gambling ads must not appeal to minors.</li><li>Change his proportions, recolour him or put him in gold.</li><li>Let AI generate new versions for production. Use the master Ink &amp; Print files.</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.ui{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}
+.game{background:radial-gradient(90% 60% at 50% 0%,#2a0f45,#0b0816 70%);border:1px solid var(--line);border-radius:22px;padding:clamp(12px,2vw,22px);--ch:clamp(50px,9.5vw,84px)}
+.gtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px}
+.gtop .lk{font-size:20px}
+.gtitle{font:italic 900 clamp(16px,2.4vw,22px) Archivo;color:var(--a);letter-spacing:-.01em}
+.reels{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:#07050D;padding:8px;border-radius:16px;border:2px solid color-mix(in srgb,var(--p) 55%,transparent)}
+.rl{height:calc(var(--ch)*3);overflow:hidden;border-radius:10px;background:#120d22}
+.st{will-change:transform}
+.sy{height:var(--ch);display:grid;place-items:center;font:italic 900 calc(var(--ch)*.52) Archivo;line-height:1}
+.sy.wd{background:var(--pp);margin:4px;height:calc(var(--ch) - 8px);border-radius:10px;--p:var(--ink);flex-direction:column}
+.sy.wd .mk{width:60%}
+.sy.bo{color:var(--ink);font-size:calc(var(--ch)*.2);}
+.sy.bo span{background:#5EF2FF;padding:.5em .6em;border-radius:8px;transform:rotate(-6deg);display:block}
+.sy.ms svg{width:70%}
+.line{position:absolute;left:4px;right:4px;top:50%;height:4px;margin-top:-2px;background:var(--a);box-shadow:0 0 16px var(--a);border-radius:4px;opacity:0;transition:opacity .2s}
+.won .line{opacity:1}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:14px}
+.stat{display:flex;gap:16px;flex-wrap:wrap}
+.stat div{font-size:12px;color:var(--mu)}
+.stat b{display:block;font:700 18px Inter;color:var(--tx);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat .wv b{color:var(--a)}
+.ctrl{display:flex;gap:8px;justify-content:flex-end;align-items:center;flex-wrap:wrap}
+.rb{width:44px;height:44px;border-radius:50%;background:var(--bg3);border:1px solid var(--line);display:grid;place-items:center;font:700 20px Inter;padding:0}
+.rb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rb[aria-pressed=true]{background:var(--a);color:var(--ink);border-color:var(--a)}
+.rb:disabled{opacity:.35;cursor:default}
+.betv{display:flex;align-items:center;gap:6px}
+.spin{--r1:7px;--r2:9.5px;width:clamp(78px,11vw,104px);height:clamp(78px,11vw,104px);border-radius:50%;border:0;padding:0;background:radial-gradient(circle at 50% 38%,#241a3a,#0b0816 72%);box-shadow:inset 0 0 0 2px var(--p),inset 0 0 16px color-mix(in srgb,var(--p) 55%,transparent),0 0 12px color-mix(in srgb,var(--p) 70%,transparent),0 0 0 var(--r1) var(--ink),0 0 0 var(--r2) var(--a),0 0 22px calc(var(--r2) - 2px) color-mix(in srgb,var(--a) 35%,transparent);display:grid;place-items:center;transition:transform .12s,box-shadow .2s}
+.spin svg{width:54%;height:54%;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.spin .t{stroke:var(--p);filter:drop-shadow(0 0 3px var(--p))}.spin .b{stroke:var(--a);filter:drop-shadow(0 0 3px var(--a))}
+.spin:hover,.spin.hv{box-shadow:inset 0 0 0 2px var(--p),inset 0 0 22px color-mix(in srgb,var(--p) 75%,transparent),0 0 18px var(--p),0 0 0 var(--r1) var(--ink),0 0 0 var(--r2) var(--a),0 0 30px calc(var(--r2) + 2px) color-mix(in srgb,var(--a) 55%,transparent)}
+.spin:active,.spin.pr{transform:scale(.92)}
+.spin.go svg,.spin.sp2 svg{animation:rot .7s linear infinite}
+.spin:disabled,.spin.dis{filter:grayscale(1);opacity:.45;cursor:default}
+@keyframes rot{to{transform:rotate(360deg)}}
+.states{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;text-align:center;font-size:13px;color:var(--mu)}
+.states .spin{--r1:4px;--r2:6px;width:54px;height:54px;margin:8px auto 12px}
+@media(max-width:900px){.ui{grid-template-columns:1fr}}
+@media(max-width:560px){.bar{grid-template-columns:1fr auto;}.bar .ctrl{grid-column:1/-1;justify-content:center;order:3}.reels{gap:3px;padding:5px}}
+</style>
+<section class="band" id="ui"><div class="w">
+  <div class="hd"><h2>Game UI kit: press Spin</h2><p>Every Slotify game shares one control bar so players feel at home across titles. The demo below is live: spin, change the bet, try Turbo and Autoplay (both are switched per market, see specs). A win lights the lime payline and shows the amount, with no celebration banners.</p></div>
+  <div class="g ui">
+    <div class="game" id="game">
+      <div class="gtop"><div class="lk" data-lk></div><span class="gtitle">Bandit Heist</span></div>
+      <div class="reels" id="reels"><div class="line"></div></div>
+      <div class="bar">
+        <div class="stat"><div>Balance<b id="bal">€1,000.00</b></div><div class="wv">Win<b id="win">€0.00</b></div></div>
+        <button class="spin" id="spinBtn" aria-label="Spin"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></button>
+        <div class="ctrl">
+          <div class="betv"><button class="rb" id="betDn" aria-label="Lower bet">−</button><div class="stat"><div>Bet<b id="bet">€1.00</b></div></div><button class="rb" id="betUp" aria-label="Raise bet">+</button></div>
+          <button class="rb" id="turbo" aria-pressed="false" aria-label="Turbo"><svg viewBox="0 0 40 40"><path d="M22 5 9 23h10l-2 12 14-19H21z"/></svg></button>
+          <button class="rb" id="auto" aria-pressed="false" aria-label="Autoplay 10 spins"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M16 14v12l10-6z"/></svg></button>
+        </div>
+      </div>
+      <p class="lbl" style="margin-top:12px">Demo only: random results, play money, no real betting.</p>
+    </div>
+    <div class="g">
+      <div class="card"><h3 style="margin-bottom:14px">Spin button states</h3>
+        <div class="states">
+          <div><div class="spin"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></div>Idle</div>
+          <div><div class="spin hv"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></div>Hover</div>
+          <div><div class="spin pr"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></div>Pressed</div>
+          <div><div class="spin sp2"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></div>Spinning</div>
+          <div><div class="spin dis"><svg viewBox="0 0 40 40"><path d="M31 14a12 12 0 0 0-21-3M9 26a12 12 0 0 0 21 3"/><path d="M31 6v8h-8M9 34v-8h8"/></svg></div>Disabled</div>
+        </div>
+        <ul class="specs" style="margin-top:18px">
+          <li><span class="mu">Style</span><b>Neon Ring: dark glass centre, inner ring and top arrow in the lead colour, outer ring and bottom arrow in the accent</b></li>
+          <li><span class="mu">Size</span><b>88 px mobile · 104 px desktop (min. 64)</b></li>
+          <li><span class="mu">Position</span><b>Right thumb zone on mobile, centre on desktop</b></li>
+          <li><span class="mu">Press</span><b>Scale 92%, 120 ms</b></li>
+          <li><span class="mu">Spinning</span><b>Icon rotates 0.6 s/turn; quick stop only where allowed</b></li>
+          <li><span class="mu">Per market</span><b>Turbo, quick stop and autoplay are config flags. Hide them where they aren't certified, and respect minimum spin times (e.g. 2.5 s in the UK).</b></li>
+          <li><span class="mu">Keyboard</span><b>Space bar spins on desktop</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ins{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ins .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start;padding:20px}
+.ph{width:min(240px,66vw);aspect-ratio:9/19.5;border-radius:36px;background:#000;padding:8px;box-shadow:0 0 0 1.5px #2b2540,0 24px 60px rgba(0,0,0,.55);position:relative}
+.scr{position:absolute;inset:8px;border-radius:29px;overflow:hidden;background:radial-gradient(90% 38% at 50% 47%,color-mix(in srgb,var(--p) 26%,transparent),transparent 75%),#0B0816;display:flex;flex-direction:column;align-items:center;padding:40px 14px 16px;text-align:center}
+.scr::before{content:"";position:absolute;top:8px;left:50%;width:72px;height:20px;border-radius:20px;background:#000;transform:translateX(-50%);z-index:2}
+.scr::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(104deg,transparent 0 22px,color-mix(in srgb,var(--p) 6%,transparent) 22px 44px);pointer-events:none}
+.ctr{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;position:relative;container-type:inline-size;z-index:1}
+.scr .lk{font-size:13.5cqw}
+.spm{width:52cqw}.spm .mk{width:100%;height:auto}
+.spm .ghost{opacity:.4}
+.lw{width:62%;margin-top:26px;position:relative;height:3px}
+.lw .tr{position:absolute;inset:0;border-radius:3px;background:color-mix(in srgb,var(--p) 22%,transparent);transform:scaleX(0)}
+.lw i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;background:var(--p);box-shadow:0 0 10px var(--p)}
+.st2{font:600 10.5px Inter;color:var(--mu);margin-top:10px;height:14px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.ph.ready .st2{font:italic 900 13px Archivo;color:#fff;letter-spacing:.02em;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.legal{position:relative;z-index:1;font:500 9.5px Inter;color:var(--mu);display:flex;justify-content:space-between;gap:6px;width:100%}
+.legal b{color:#fff;background:#ff4d5e;border-radius:4px;padding:1px 4px}
+.run .lw .tr,.spinrun .lw .tr{animation:grow .5s .1s cubic-bezier(.3,.8,.3,1) both}
+@keyframes grow{to{transform:none}}
+.spinrun .c{animation:reelspin 1.25s cubic-bezier(.45,.02,.25,1.1) both}
+.spinrun .c2{animation-duration:1.5s}.spinrun .c3{animation-duration:1.75s}
+@keyframes reelspin{0%{transform:translateY(1020px)}100%{transform:none}}
+.spinrun .spm{animation:punch .35s 1.75s ease-out both}
+@keyframes punch{50%{transform:scale(1.07)}100%{transform:none}}
+.spinrun .sp polygon{transform-origin:100% 50%;animation:zip .35s 1.8s ease-out both}
+.tl{list-style:none;margin:12px 0 0;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tl li b{font:700 14px Inter;color:var(--p);white-space:nowrap;font-variant-numeric:tabular-nums}
+.inote{margin-top:16px}
+@media(max-width:1100px){.ins{grid-template-columns:1fr}}
+@media(max-width:600px){.ins .card{grid-template-columns:1fr}.ph{margin:0 auto}}
+</style>
+<section class="band" id="intro"><div class="w">
+  <div class="hd"><h2>Game intro: logo only</h2><p>Every game opens on Deep Ink with the studio logo while assets load. A thin payline draws across the screen, the logo locks onto it, and the same line fills as the loading bar. Two approved versions, under 2 seconds of logo each.</p></div>
+  <div class="g ins">
+    <div class="card">
+      <div class="ph" id="phA"><div class="scr">
+        <div class="ctr"><div class="lk" data-lk></div><div class="lw"><span class="tr"></span><i></i></div><div class="st2">0%</div></div>
+        <div class="legal"><span><b>18+</b> Play responsibly</span><span>Powered by Slotify</span></div>
+      </div></div>
+      <div><h3>A. Full logotype</h3><p class="mu" style="margin-top:6px">Reel Lock: the bars drop and lock, the wordmark wipes in, speed lines snap out.</p>
+        <ol class="tl"><li><b>0.0 s</b><span>Bars drop, 120 ms apart, small overshoot</span></li><li><b>0.1 s</b><span>Payline draws out under the logo</span></li><li><b>0.4 s</b><span>Wordmark wipes in</span></li><li><b>0.55 s</b><span>Speed lines snap out</span></li><li><b>1.2 s</b><span>Payline fills with real loading progress</span></li><li><b>Loaded</b><span>"Tap to play" blinks; sound starts after the tap</span></li></ol>
+        <button class="btn" style="margin-top:16px" data-intro="phA">Replay</button></div>
+    </div>
+    <div class="card">
+      <div class="ph" id="phB"><div class="scr">
+        <div class="ctr"><div class="spm" id="spm"></div><div class="lw"><span class="tr"></span><i></i></div><div class="st2">0%</div></div>
+        <div class="legal"><span><b>18+</b> Play responsibly</span><span>Powered by Slotify</span></div>
+      </div></div>
+      <div><h3>B. Short logo spin</h3><p class="mu" style="margin-top:6px">Each bar is a reel. Faded bar shapes stream past, then the reels stop left to right and land on the S.</p>
+        <ol class="tl"><li><b>0.0 s</b><span>All three reels spin</span></li><li><b>1.25 s</b><span>Left reel stops with a small bounce</span></li><li><b>1.5 s</b><span>Middle reel stops</span></li><li><b>1.75 s</b><span>Right reel stops; the mark punches 7% and the speed lines snap out</span></li><li><b>2.0 s</b><span>Payline fills with loading progress</span></li></ol>
+        <button class="btn" style="margin-top:16px" data-intro="phB">Replay</button></div>
+    </div>
+  </div>
+  <p class="lbl inote">Sound: soft reel ticks while spinning, one "clunk" per reel stop. Keep 18+ and "Play responsibly" on the first screen and adapt the wording per market. Version B also works as the app splash and the loader between game screens.</p>
+</div></section>
+
+<style>
+.lob{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:14px;border-radius:16px}
+.grid>div{aspect-ratio:2/1;border-radius:8px;display:grid;place-items:center;font:700 clamp(9px,1.2vw,13px) Archivo;letter-spacing:.02em;overflow:hidden;padding:0 6px;text-align:center}
+.dk{background:#141221}.dk>div{background:#24223a;color:#77738f}
+.lt{background:#fff}.lt>div{background:#efefef;color:#9a9a9a}
+.grid .me .lk{font-size:12cqw}.grid .me{box-shadow:0 0 0 2px var(--p)}
+.lt .me{--wm:#0E0B1A;box-shadow:none}
+.lt.grn .me{--p:#0E0B1A}
+.th{grid-template-columns:1fr 0.75fr 1.33fr;margin-top:16px;align-items:end}
+.tc{position:relative;border-radius:16px;overflow:hidden;background:radial-gradient(60% 34% at 50% 100%,color-mix(in srgb,#FF2D8A 70%,transparent),transparent 100%),radial-gradient(80% 70% at 50% 55%,#1a0f30,#0d0a19 70%);display:flex;align-items:flex-end;justify-content:center}
+.tc img{height:82%;position:absolute;bottom:0;left:50%;transform:translateX(-50%);-webkit-mask-image:radial-gradient(58% 62% at 50% 48%,#000 58%,transparent 100%);mask-image:radial-gradient(58% 62% at 50% 48%,#000 58%,transparent 100%)}
+.tc .tn{position:relative;font:italic 900 clamp(18px,2.6vw,30px)/.9 Archivo;color:#C6FF3D;text-shadow:0 3px 0 #0E0B1A;margin-bottom:12px;text-align:center}
+.tc .tn span{display:block;color:#fff}
+.tc .bdg{position:absolute;top:10px;left:10px;width:28px;height:28px;border-radius:8px;background:#0E0B1A;display:grid;place-items:center;--p:#FF2D8A}
+.tc .bdg [data-mk]{width:22px}
+.tc .new{position:absolute;top:10px;right:10px;background:#C6FF3D;color:#0E0B1A;font:800 11px Inter;padding:4px 8px;border-radius:6px}
+.th .lbl{display:block;margin-top:8px}
+@media(max-width:800px){.lob{grid-template-columns:1fr}.th{grid-template-columns:1fr 1fr}.th>div:last-child{grid-column:1/-1}}
+</style>
+<section class="band" id="lobby"><div class="w">
+  <div class="hd"><h2>Standing out in the casino lobby</h2><p>Partners show providers in small tiles next to dozens of others, on dark and on light pages. The Slotify tile uses the full lockup, centred, with the mark at least 28 px tall. On light lobbies the wordmark turns Deep Ink.</p></div>
+  <div class="g lob">
+    <div><div class="grid dk" id="gdk"></div><span class="lbl">Dark lobby · other names are placeholders</span></div>
+    <div><div class="grid lt" id="glt"></div><span class="lbl">Light lobby</span></div>
+  </div>
+  <h3 style="margin:40px 0 4px">Game thumbnails</h3><p class="mu">Game art leads; the brand is a small Slotify badge top‑left. Title in Archivo 900 Italic on the lower third. Lime "NEW" tag only for the first 30 days.</p>
+  <div class="g th">
+    <div><div class="tc" style="aspect-ratio:1"><img src="img/dash-peace.webp" alt=""><span class="bdg"><span data-mk></span></span><span class="new">NEW</span><div class="tn">BANDIT<span>HEIST</span></div></div><span class="lbl">Square 1:1 · e.g. 600×600</span></div>
+    <div><div class="tc" style="aspect-ratio:3/4"><img src="img/dash-peace.webp" alt=""><span class="bdg"><span data-mk></span></span><div class="tn">BANDIT<span>HEIST</span></div></div><span class="lbl">Portrait 3:4 · e.g. 600×800</span></div>
+    <div><div class="tc" style="aspect-ratio:16/9"><img src="img/dash-peace.webp" alt=""><span class="bdg"><span data-mk></span></span><span class="new">NEW</span><div class="tn">BANDIT<span>HEIST</span></div></div><span class="lbl">Landscape 16:9 · e.g. 1280×720</span></div>
+  </div>
+  <p class="lbl" style="margin-top:14px">Sizes are common examples. Each aggregator and operator has its own spec sheet; always confirm before export.</p>
+</div></section>
+
+<style>
+.ex{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.ex figure{margin:0;border-radius:18px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+.ex img{display:block;width:100%;height:100%;object-fit:cover}
+.ex figcaption{padding:12px 16px;font-size:14px;color:var(--mu)}
+.ex .side{display:grid;gap:16px}
+.ex3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+.kit{columns:2 260px;column-gap:32px;margin-top:16px;padding:0;list-style:none}
+.kit li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kit b{display:block}
+@media(max-width:800px){.ex,.ex3{grid-template-columns:1fr}}
+</style>
+<section class="band" id="expo"><div class="w">
+  <div class="hd"><h2>Expo: the booth everyone photographs</h2><p>At ICE, SiGMA and similar shows Dash does the selling. Black booth, glowing magenta logo, and a giant Dash bursting out of a slot‑machine top hat as the photo moment.</p></div>
+  <div class="g ex">
+    <figure><img src="img/booth.webp" alt="Concept of the Slotify booth with a giant Bandit Bunny coming out of a top hat"><figcaption>Booth concept · 3 m Dash figure (3D plush version) as the selfie spot</figcaption></figure>
+    <div class="side">
+      <figure><img src="img/costume.webp" alt="Dash walking costume high-fiving visitors at the booth"><figcaption>Walking costume: Dash works the show floor</figcaption></figure>
+      <figure><img src="img/merch.webp" alt="Merch table with plush bunnies, vinyl figures, masks and caps"><figcaption>Merch: plush, vinyl figure, masks, pins, caps</figcaption></figure>
+    </div>
+  </div>
+  <div class="g ex3">
+    <figure style="margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line)"><img src="img/rollup.webp" alt="Roll-up banner with the Slotify logo and the Bandit coming out of a slot reel" style="display:block;width:100%;aspect-ratio:2/3;object-fit:cover"></figure>
+    <div class="card" style="grid-column:span 2"><h3>Booth kit</h3><ul class="kit">
+      <li><b>Back wall</b><span class="mu">Deep Ink, lit magenta lockup, reel‑stripe pattern on the side returns</span></li>
+      <li><b>Roll‑ups</b><span class="mu">Standard 85×200 cm · logo top, Dash middle, "Play it bold." in lime</span></li>
+      <li><b>Hero figure</b><span class="mu">Dash ~3 m in the slot‑machine top hat</span></li>
+      <li><b>Neon sign</b><span class="mu">Outline lockup in magenta neon for the meeting area</span></li>
+      <li><b>LED screens</b><span class="mu">Game trailers with Glitch and Reel Lock stings</span></li>
+      <li><b>Walking costume</b><span class="mu">Full Dash suit for show floor rounds</span></li>
+      <li><b>Photo wall</b><span class="mu">"Blink and you’ll miss me" frame, visitors pose with free masks</span></li>
+      <li><b>Giveaways</b><span class="mu">Black bandit masks, magenta bunny ears, stickers, pins</span></li>
+      <li><b>Staff</b><span class="mu">Black Slotify tees, magenta lanyards, lime sneakers optional</span></li>
+      <li><b>Lead game</b><span class="mu">Business card into a demo slot, daily draw for a Dash plush</span></li>
+    </ul></div>
+  </div>
+</div></section>
+
+<style>
+.as{grid-template-columns:repeat(3,minmax(0,1fr))}
+.as h3{margin-bottom:10px}
+.as label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer;min-height:44px}
+.as input{width:20px;height:20px;accent-color:var(--a);flex:none;margin-top:2px}
+.as label:has(input:checked) span{color:var(--mu);text-decoration:line-through}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.prog i{flex:1;height:10px;background:var(--bg3);border-radius:10px;overflow:hidden}
+.prog i b{display:block;height:100%;background:var(--a);width:0;transition:width .3s}
+.prog span{font:700 15px Inter;white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--mu);font-size:14px}
+footer .lk{font-size:28px}
+@media(max-width:900px){.as{grid-template-columns:1fr}}
+</style>
+<section class="band" id="assets"><div class="w">
+  <div class="hd"><h2>What a slot provider needs to ship</h2><p>The full brand and provider pack. Tick items off as they're delivered; your progress is saved in this browser.</p></div>
+  <div class="prog"><i><b id="pb"></b></i><span id="pt">0 / 0</span></div>
+  <div class="g as" id="as"></div>
+</div></section>
+
+<div class="hud" id="hud" aria-label="Presentation controls"><button id="hPrev" aria-label="Previous">←</button><span id="hCnt">1 / 1</span><button id="hNext" aria-label="Next">→</button><button id="hEx">Exit</button></div>
+<footer><div class="lk" data-lk></div><span>Slotify brand guidelines · v1.0 · December 2026 · 18+ Play responsibly</span></footer>
+
+<script>
+{
+const src=document.getElementById('mkSrc');
+const M=c=>{const s=src.cloneNode(true);s.removeAttribute('id');s.setAttribute('class','mk '+(c||''));return s.outerHTML};
+const L=c=>`<div class="lk ${c||''}">${M()}<span class="wm">SLOTIFY</span></div>`;
+document.querySelectorAll('[data-lk]').forEach(e=>{e.innerHTML=M()+'<span class="wm">SLOTIFY</span>'});
+document.querySelectorAll('[data-mk]').forEach(e=>{e.innerHTML=M()});
+document.querySelectorAll('[data-gl]').forEach(e=>{e.innerHTML=`<div class="base">${L()}</div><div class="g1" aria-hidden="true">${L()}</div><div class="g2" aria-hidden="true">${L()}</div>`});
+
+/* version switch */
+const setV=v=>{document.documentElement.dataset.v=v==='green'?'green':'';document.querySelectorAll('[data-setv]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.setv===v));try{localStorage.setItem('slotify-v',v)}catch(e){}};
+document.querySelectorAll('[data-setv]').forEach(b=>b.addEventListener('click',()=>setV(b.dataset.setv)));
+try{const v=localStorage.getItem('slotify-v');if(v)setV(v)}catch(e){}
+
+/* replays */
+const replay=(el,cls)=>{const c=cls.split(' ');el.classList.remove(...c);void el.offsetWidth;el.classList.add(...c)};
+document.querySelectorAll('[data-replay]').forEach(b=>b.addEventListener('click',()=>replay(document.getElementById(b.dataset.replay),b.dataset.cls||'reel')));
+replay(document.getElementById('a2'),'dash');
+
+/* swatches */
+const SW=[['Hot Magenta','#FF2D8A','255 45 138','Lead (Magenta) · accent (Green)'],['Acid Lime','#C6FF3D','198 255 61','Win colour · lead (Green)'],['Deep Ink','#0E0B1A','14 11 26','Backgrounds, text on colour'],['White','#FFFFFF','255 255 255','Wordmark, body text on ink']];
+const sw=document.getElementById('sw');
+sw.innerHTML=SW.map(s=>`<button class="chip" data-copy="${s[1]}"><div class="c" style="background:${s[1]};color:${s[1]==='#0E0B1A'?'#fff':'#0E0B1A'};${s[1]==='#0E0B1A'?'box-shadow:inset 0 0 0 1px #2E2547':''}">${s[0]}</div><div class="t"><b>${s[1]}</b><span>RGB ${s[2]}</span><span>${s[3]}</span><em></em></div></button>`).join('');
+const copy=async(t,el)=>{try{await navigator.clipboard.writeText(t);el.textContent='Copied'}catch(e){el.textContent='Select and copy: '+t.slice(0,20)}setTimeout(()=>el.textContent=el.dataset.l||'',1600)};
+sw.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b)copy(b.dataset.copy,b.querySelector('em'))});
+const tb=document.querySelector('[data-copytok]');tb.dataset.l=tb.textContent;tb.addEventListener('click',()=>copy(document.getElementById('tok').textContent,tb));
+
+/* spin icon */
+const ICON='<svg viewBox="0 0 40 40" aria-hidden="true"><g class="t"><path d="M31 14a12 12 0 0 0-21-3"/><path d="M31 6v8h-8"/></g><g class="b"><path d="M9 26a12 12 0 0 0 21 3"/><path d="M9 34v-8h8"/></g></svg>';
+document.querySelectorAll('.spin').forEach(b=>{b.innerHTML=ICON});
+/* slot demo */
+const mask='<svg viewBox="0 0 60 34"><circle cx="30" cy="17" r="17" fill="#FF2D8A"/><path d="M6 14Q30 2 54 14Q53 25 41 24Q35 18 30 20Q25 18 19 24Q7 25 6 14Z" fill="#0E0B1A"/><ellipse cx="19" cy="16" rx="5" ry="3.6" fill="#fff"/><ellipse cx="41" cy="16" rx="5" ry="3.6" fill="#fff"/></svg>';
+const SY={w:{h:`<div class="sy wd">${M()}</div>`,p:20},m:{h:`<div class="sy ms">${mask}</div>`,p:12},b:{h:'<div class="sy bo"><span>BONUS</span></div>',p:8},a:{h:'<div class="sy" style="color:#FF2D8A">A</div>',p:5},k:{h:'<div class="sy" style="color:#C6FF3D">K</div>',p:4},q:{h:'<div class="sy" style="color:#5EF2FF">Q</div>',p:3},j:{h:'<div class="sy" style="color:#FFB020">J</div>',p:2}};
+const KEYS=['w','m','b','a','a','k','k','q','q','j','j','j'];
+const rnd=()=>KEYS[Math.floor(Math.random()*KEYS.length)];
+const reelsEl=document.getElementById('reels');
+const R=[0,1,2,3,4].map(()=>[rnd(),rnd(),rnd()]);
+const reelDivs=R.map(col=>{const d=document.createElement('div');d.className='rl';d.innerHTML='<div class="st">'+col.map(k=>SY[k].h).join('')+'</div>';reelsEl.insertBefore(d,reelsEl.querySelector('.line'));return d});
+const BETS=[0.2,0.5,1,2,5,10];let bi=2,bal=1000,busy=false,turbo=false,auto=0;
+const fmt=n=>'€'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const $=id=>document.getElementById(id);
+const upd=()=>{$('bal').textContent=fmt(bal);$('bet').textContent=fmt(BETS[bi]);$('betDn').disabled=busy||bi===0;$('betUp').disabled=busy||bi===BETS.length-1;$('spinBtn').disabled=!busy&&bal<BETS[bi]};
+const game=$('game'),sb=$('spinBtn');
+function spin(){
+  if(busy)return;const bet=BETS[bi];if(bal<bet){auto=0;$('auto').setAttribute('aria-pressed','false');return}
+  busy=true;bal-=bet;game.classList.remove('won');$('win').textContent=fmt(0);sb.classList.add('go');upd();
+  const fin=R.map(()=>[rnd(),rnd(),rnd()]);
+  if(Math.random()<.32){const k=['m','b','a','k','q','j'][Math.floor(Math.random()*6)];const n=3+Math.floor(Math.random()*2.4);for(let i=0;i<n;i++)fin[i][1]=Math.random()<.15?'w':k}
+  let done=0;const sp=turbo?.45:1;
+  reelDivs.forEach((d,i)=>{
+    const strip=[...R[i]];for(let j=0;j<10+i*4;j++)strip.push(rnd());strip.push(...fin[i]);
+    const st=d.querySelector('.st');st.style.transition='none';st.style.transform='translateY(0)';st.innerHTML=strip.map(k=>SY[k].h).join('');
+    void st.offsetWidth;
+    st.style.transition=`transform ${(0.9+i*0.2)*sp}s cubic-bezier(.22,.9,.3,1.06)`;
+    st.style.transform=`translateY(${-(strip.length-3)/strip.length*100}%)`;
+    setTimeout(()=>{R[i]=fin[i];st.style.transition='none';st.style.transform='translateY(0)';st.innerHTML=fin[i].map(k=>SY[k].h).join('');if(++done===5)settle(bet)},((0.9+i*0.2)*sp)*1000+40);
+  });
+}
+function settle(bet){
+  const mid=R.map(c=>c[1]);let base=mid.find(k=>k!=='w')||'w',n=0;
+  for(const k of mid){if(k===base||k==='w')n++;else break}
+  let win=0;if(n>=3)win=bet*SY[base].p*(n-2)*(base==='w'?1.5:1);
+  if(win>0){bal+=win;$('win').textContent=fmt(win);game.classList.add('won')}
+  busy=false;sb.classList.remove('go');upd();
+  if(auto>0){auto--;if(auto===0)$('auto').setAttribute('aria-pressed','false');setTimeout(spin,win>0?1300:350)}
+}
+sb.addEventListener('click',()=>{if(auto&&!busy)return;spin()});
+$('betDn').addEventListener('click',()=>{if(bi>0){bi--;upd()}});
+$('betUp').addEventListener('click',()=>{if(bi<BETS.length-1){bi++;upd()}});
+$('turbo').addEventListener('click',e=>{turbo=!turbo;e.currentTarget.setAttribute('aria-pressed',turbo)});
+$('auto').addEventListener('click',e=>{if(auto){auto=0;e.currentTarget.setAttribute('aria-pressed','false')}else{auto=10;e.currentTarget.setAttribute('aria-pressed','true');if(!busy){auto--;spin()}}});
+upd();
+
+/* intro */
+const spm=$('spm');
+{const sv=src.cloneNode(true);sv.removeAttribute('id');sv.setAttribute('class','mk');
+ const cols=[...sv.querySelectorAll('.c')];
+ const pats=cols.map(g=>[...g.querySelectorAll('rect')].map(r=>[+r.getAttribute('y'),+r.getAttribute('height')]));
+ cols.forEach((g,ci)=>{const x=g.querySelector('rect').getAttribute('x');
+   for(let k=1;k<=6;k++){pats[(ci+k)%3].forEach(([y,h])=>{const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',x);r.setAttribute('y',y-170*k);r.setAttribute('width',34);r.setAttribute('height',h);r.setAttribute('rx',13);r.setAttribute('class','ghost');g.appendChild(r)})}});
+ spm.appendChild(sv)}
+const rafs={};
+function intro(id){
+  const ph=$(id),cls=id==='phA'?'run':'spinrun',delay=id==='phA'?1200:2000,dur=1600;
+  cancelAnimationFrame(rafs[id]);ph.classList.remove(cls,'ready');
+  const bar=ph.querySelector('.lw i'),st=ph.querySelector('.st2');bar.style.width='0';st.textContent='0%';
+  void ph.offsetWidth;ph.classList.add(cls);
+  const t0=performance.now()+delay;
+  const step=t=>{const p=Math.max(0,Math.min(1,(t-t0)/dur));const e=p<1?1-(1-p)**2.2:1;bar.style.width=(e*100)+'%';st.textContent=Math.round(e*100)+'%';if(p<1)rafs[id]=requestAnimationFrame(step);else{ph.classList.add('ready');st.textContent='TAP TO PLAY'}};
+  rafs[id]=requestAnimationFrame(step);
+}
+document.querySelectorAll('[data-intro]').forEach(b=>b.addEventListener('click',()=>intro(b.dataset.intro)));
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){intro(e.target.id);io.unobserve(e.target)}},{threshold:.4});
+['phA','phB'].forEach(id=>io.observe($(id)));
+
+/* lobby */
+const NAMES=['NORTHPEAK','REELHOUSE','LUMA','VOLTA','KINGSTON','ORBIT','PIXELWAY','MERIDIAN','HALO','FENRIR','CASCADE'];
+const lob=(id)=>{const g=$(id);const cells=NAMES.map(n=>`<div>${n}</div>`);cells.splice(5,0,`<div class="me">${L()}</div>`);g.innerHTML=cells.join('')};
+lob('gdk');lob('glt');
+const syncLt=()=>$('glt').classList.toggle('grn',document.documentElement.dataset.v==='green');
+document.querySelectorAll('[data-setv]').forEach(b=>b.addEventListener('click',syncLt));syncLt();
+
+/* assets */
+const AS=[['Logo & identity',['Logo master SVG (all versions: Magenta, Green, mono white, mono black)','PNG exports @1x/2x/4x, transparent','EPS / PDF for print','App icon 1024×1024 + favicon set (16, 32, 180, 512)','Glitch and neon outline versions','Font files + OFL licences (Archivo, Inter)','Colour tokens (CSS, JSON, Figma styles)']],
+['Game & motion',['Logo animations: Lottie JSON, MP4 1080p, WebM with alpha','Studio intro (Spine or Lottie), under 2 s','Shared game UI kit in Figma: spin, bet, turbo, autoplay, menu','Loading screen template + 18+ / responsible‑gaming strip','UI sound pack: spin, reel stop, button click','"Powered by Slotify" badge for game footers']],
+['Provider & partners',['Provider logo pack for aggregators (dark, light, mono)','Game thumbnails per operator spec (1:1, 3:4, 16:9 and more)','Game sheet PDF: RTP, volatility, max win, features','Market config sheet: turbo, quick stop, autoplay, buy feature on/off per jurisdiction','Promo kit per game: banners, social posts, trailer','Certification docs per market (test lab reports)','Company one‑pager + pitch deck','Bandit Bunny 3D model + flat 2D version + sticker set']]];
+const asEl=$('as');let saved={};try{saved=JSON.parse(localStorage.getItem('slotify-assets')||'{}')}catch(e){}
+asEl.innerHTML=AS.map((g,gi)=>`<div class="card"><h3>${g[0]}</h3>${g[1].map((t,ti)=>`<label><input type="checkbox" id="as-${gi}-${ti}" ${saved['as-'+gi+'-'+ti]?'checked':''}><span>${t}</span></label>`).join('')}</div>`).join('');
+const prog=()=>{const all=asEl.querySelectorAll('input'),ch=asEl.querySelectorAll('input:checked');$('pb').style.width=(ch.length/all.length*100)+'%';$('pt').textContent=ch.length+' / '+all.length+' delivered'};
+asEl.addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('slotify-assets',JSON.stringify(saved))}catch(err){}prog()});prog();
+
+/* present mode */
+const slides=[document.querySelector('.hero'),...document.querySelectorAll('section.band')];
+const root=document.documentElement;
+const curIdx=()=>{let b=0,bd=1e9;slides.forEach((sl,i)=>{const d=Math.abs(sl.getBoundingClientRect().top);if(d<bd){bd=d;b=i}});return b};
+const cnt=()=>{$('hCnt').textContent=(curIdx()+1)+' / '+slides.length};
+const go=i=>{const k=Math.max(0,Math.min(slides.length-1,i));slides[k].scrollIntoView({behavior:'smooth',block:'start'});$('hCnt').textContent=(k+1)+' / '+slides.length};
+const setP=on=>{const i=curIdx();root.classList.toggle('pres',on);$('pres').setAttribute('aria-pressed',on);
+  try{if(on&&root.requestFullscreen)root.requestFullscreen().catch(()=>{});if(!on&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(err){}
+  requestAnimationFrame(()=>go(i))};
+$('pres').addEventListener('click',()=>setP(!root.classList.contains('pres')));
+$('hEx').addEventListener('click',()=>setP(false));
+$('hPrev').addEventListener('click',()=>go(curIdx()-1));
+$('hNext').addEventListener('click',()=>go(curIdx()+1));
+addEventListener('scroll',()=>{if(root.classList.contains('pres'))cnt()},{passive:true});
+document.addEventListener('keydown',e=>{if(!root.classList.contains('pres'))return;
+  if(['ArrowRight','ArrowDown','PageDown'].includes(e.key)){e.preventDefault();go(curIdx()+1)}
+  else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();go(curIdx()-1)}
+  else if(e.key==='Escape')setP(false)});
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target===document.body){const r=game.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){e.preventDefault();sb.click()}}});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operator Hub · Integrate Slotify Games</title>
+<meta name="claude:search" content="One RGS integration for every Slotify game. Game sheets, certificates, marketing kits and a banner studio for operators. Part of the Slotify studio website: dark neon look with magenta logo and the Dash, the Bandit Bunny mascot.">
+<meta name="description" content="One RGS integration for every Slotify game. Game sheets, certificates, marketing kits and a banner studio for operators.">
+<link rel="canonical" href="https://www.slotify.com/operators.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Slotify"><meta property="og:title" content="Operator Hub · Integrate Slotify Games"><meta property="og:description" content="One RGS integration for every Slotify game. Game sheets, certificates, marketing kits and a banner studio for operators."><meta property="og:url" content="https://www.slotify.com/operators.html"><meta property="og:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Operator Hub · Integrate Slotify Games"><meta name="twitter:description" content="One RGS integration for every Slotify game. Game sheets, certificates, marketing kits and a banner studio for operators."><meta name="twitter:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="theme-color" content="#0E0B1A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,700;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.oh{position:relative;overflow:hidden;padding:clamp(32px,6vw,88px) 0 clamp(48px,6vw,80px)}
+.oh .w{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.oh h1{font-size:clamp(56px,9vw,128px);line-height:.86}
+.oh h1 span{display:block}
+.oh .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.br{background:#0B0816;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 40px 100px -40px color-mix(in srgb,var(--p) 55%,transparent);position:relative}
+.br .tb{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.br .tb i{width:10px;height:10px;border-radius:50%;background:#2E2547;display:block}
+.br .tb span{margin-left:10px;flex:1;background:var(--bg2);border-radius:8px;padding:6px 12px;font:500 12px Inter;color:var(--mu)}
+.br .in{padding:16px;display:grid;gap:12px}
+.br .row{display:flex;justify-content:space-between;align-items:center;font:800 12px Inter;letter-spacing:.06em;text-transform:uppercase}
+.br .row b{color:var(--p)}
+.br .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.br .tiles img{aspect-ratio:1;object-fit:cover;border-radius:10px;width:100%}
+.br .tiles .me{aspect-ratio:1;border-radius:10px;background:var(--p);display:grid;place-items:center;container-type:inline-size}
+.br .tiles .me .lk{font-size:13cqw;--wm:var(--ink)}.br .tiles .me .mk rect,.br .tiles .me .mk polygon{fill:var(--ink)}
+.br .ph{height:10px;border-radius:6px;background:var(--bg2)}
+.br .bun{position:absolute;right:-10px;bottom:-14px;width:30%}
+.bs{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px;align-items:start}
+.ctl{display:grid;gap:22px}
+.ctl h4{font:800 12px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:0 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:1.5px solid var(--line);background:transparent;border-radius:12px;padding:0 14px;min-height:44px;font:700 14px Inter;color:var(--mu)}
+.opts button[aria-pressed=true]{border-color:var(--p);color:var(--tx);background:color-mix(in srgb,var(--p) 14%,transparent)}
+.sw{width:30px;height:30px;border-radius:50%;display:inline-block;vertical-align:middle}
+.stage{background:var(--ink0);border:1px solid var(--line);border-radius:var(--r);padding:clamp(16px,3vw,32px);display:grid;place-items:center;min-height:440px;background-image:linear-gradient(45deg,#120d20 25%,transparent 25%,transparent 75%,#120d20 75%),linear-gradient(45deg,#120d20 25%,transparent 25%,transparent 75%,#120d20 75%);background-size:24px 24px;background-position:0 0,12px 12px}
+.bprev{position:relative;overflow:hidden;background:var(--bc);color:var(--bt);border-radius:10px;container-type:inline-size;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.bprev img{position:absolute;object-fit:cover}
+.bprev .tx{position:absolute;display:grid;align-content:end}
+.bprev .hl{font:italic 900 1em/0.95 Archivo;text-transform:uppercase;letter-spacing:-.01em}
+.bprev .gn{font:italic 900 .5em/1 Archivo;text-transform:uppercase;margin-top:.2em}
+.bprev .ft{position:absolute;font:700 1em Inter;opacity:.9;display:flex;gap:.6em;align-items:center}
+.bprev .ft .lk{font-size:1.4em;--wm:var(--bt)}.bprev .ft .mk rect,.bprev .ft .mk polygon{fill:var(--bt)}
+.f-tile{max-width:420px}.f-tile img{left:0;top:0;width:100%;height:62%}.f-tile .tx{left:6cqw;right:6cqw;top:62%;bottom:14cqw;font-size:11cqw}.f-tile .ft{left:6cqw;bottom:4cqw;font-size:3cqw}
+.f-story{max-width:280px}.f-story img{left:0;top:0;width:100%;height:60%}.f-story .tx{left:7cqw;right:7cqw;top:60%;bottom:20cqw;font-size:14cqw}.f-story .ft{left:7cqw;bottom:7cqw;font-size:4.2cqw}
+.f-mpu{max-width:420px}.f-mpu img{right:0;top:0;width:55%;height:100%}.f-mpu .tx{left:6cqw;width:42%;top:6cqw;bottom:18cqw;font-size:9cqw}.f-mpu .ft{left:6cqw;bottom:5cqw;font-size:3.2cqw;flex-direction:column;align-items:flex-start;max-width:36%}
+.f-hero{max-width:760px}.f-hero img{right:0;top:0;width:55%;height:100%}.f-hero .tx{left:5cqw;width:42%;top:5cqw;bottom:12cqw;font-size:7.5cqw}.f-hero .ft{left:5cqw;bottom:4cqw;font-size:1.8cqw;max-width:40%;flex-wrap:wrap}
+.f-leader{max-width:760px}.f-leader img{right:0;top:0;width:26%;height:100%}.f-leader .tx{left:2.5cqw;top:0;bottom:0;width:50%;display:flex;align-items:center;gap:2cqw;font-size:4.6cqw}.f-leader .gn{margin:0;font-size:.55em}.f-leader .ft{right:28%;top:50%;transform:translateY(-50%);font-size:1.3cqw}
+.bx{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:16px}
+.steps4{grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s}
+.steps4 .card{position:relative;padding-top:64px}
+.steps4 .card::before{counter-increment:s;content:"0" counter(s);position:absolute;top:18px;left:24px;font:italic 900 34px Archivo;color:var(--p)}
+.steps4 .card h3{margin-bottom:8px}
+.rel{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rel .gc .bd h3{font-size:18px}
+.dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dl .card{display:grid;gap:10px;align-content:start;transition:border-color .2s,transform .2s}
+.dl .card:hover{border-color:var(--p);transform:translateY(-3px)}
+.dl .card span{font:800 12px Inter;letter-spacing:.06em;color:var(--a)}
+.dl a{text-decoration:none}
+@media(max-width:1000px){.rel{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4,.dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.oh .w,.bs{grid-template-columns:1fr}.stage{min-height:300px}}
+@media(max-width:560px){.rel{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4,.dl{grid-template-columns:1fr}.br .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.br .tiles>:nth-child(n+7){display:none}}
+</style>
+<script>try{if(!sessionStorage.getItem('sfy-boot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('sfy-boot','1');document.documentElement.classList.add('booting');setTimeout(function(){document.documentElement.classList.remove('booting')},2700)}}catch(e){}</script>
+</head>
+<body>
+<div class="boot" aria-hidden="true"><div class="in"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-170" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-340" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-290" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-510" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-418" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-680" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-850" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-800" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-1020" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-928" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-170" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-120" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-340" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-248" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-510" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-680" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-630" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-850" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-758" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-1020" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-170" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-78" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-340" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-510" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-460" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-680" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-588" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-850" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-1020" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-970" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><i></i><small>Loading reels</small></div></div>
+<header class="nav" id="nav"><div class="w"><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><ul><li><a href="index.html#games">Games</a></li><li><a href="forge.html">Forge</a></li><li><a href="operators.html" aria-current=page>Operators</a></li><li><a href="news.html">News</a></li><li><a href="careers.html">Careers</a></li><li><a href="brand.html">Brand</a></li><li class="mcta"><a href="index.html#games">Play demos →</a></li></ul><a class="btn btn-p" href="index.html#games"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play demos</a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i></button></div></header>
+<main>
+<section class="oh scan"><div class="noise"></div><div class="stripes"></div>
+<div class="w">
+  <div><span class="tag">Operator hub</span><h1 style="margin-top:22px"><span>Your lobby.</span><span><em>Just louder.</em></span></h1>
+    <p class="lead" style="margin-top:24px">One RGS integration. Every Slotify game, every asset, every certificate. Watch our titles land in your lobby, then build the banners to sell them, right here.</p>
+    <div class="btns"><a class="btn btn-p" href="#golive">Start integration</a><a class="btn btn-o" href="#banners">Open banner studio</a></div></div>
+  <div class="br" aria-hidden="true">
+    <div class="tb"><i></i><i></i><i></i><span>yourcasino.com/lobby</span></div>
+    <div class="in">
+      <div class="row"><span>New: Slotify games</span><b>Live</b></div>
+      <div class="tiles"><div class="me"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span></div><img src="img/lucha-loca.webp" alt=""><img src="img/mortis-freakshow.webp" alt=""><img src="img/lex-fortune.webp" alt=""><img src="img/katanas-fortune-40.webp" alt=""><img src="img/lex-power-up.webp" alt=""><img src="img/six-feet-under.webp" alt=""><img src="img/dockside-diamonds.webp" alt=""></div>
+      <div class="ph" style="width:60%"></div><div class="ph" style="width:40%"></div>
+    </div>
+    <div class="bun"><img src="img/dash-point.webp" alt=""></div>
+  </div>
+</div></section>
+
+<div class="tick" aria-hidden="true"><div><span>Classic lines</span><span>Cascades</span><span>Multiways</span><span>Hold &amp; Spin</span><span>Bonus buy</span><span>Ante bet</span><span>Provider jackpots</span><span>Free rounds</span><span>Tournaments</span><span>Classic lines</span><span>Cascades</span><span>Multiways</span><span>Hold &amp; Spin</span><span>Bonus buy</span><span>Ante bet</span><span>Provider jackpots</span><span>Free rounds</span><span>Tournaments</span></div></div>
+
+<section class="sec" id="banners"><div class="w">
+  <div class="sh"><h2>Banner <em>studio.</em></h2><p class="lead">Pick a game, pick a size, hit export. On‑brand promo art for your lobby, CRM and socials. No designer needed, no waiting on us.</p></div>
+  <div class="bs" id="bstudio">
+    <div class="card ctl">
+      <div class="field"><label for="bgame">01 · Game</label><select id="bgame"><option value="lucha-loca">Lucha Loca</option><option value="lex-power-up">Lex Power Up</option><option value="mortis-freakshow">Mortis Freakshow</option><option value="dockside-diamonds">Dockside Diamonds</option><option value="lex-fortune">Lex Fortune</option><option value="katanas-fortune-40">Katana’s Fortune 40</option><option value="scarabs-secret">Scarab’s Secret</option><option value="six-feet-under">Six Feet Under</option></select></div>
+      <div><h4>02 · Format</h4><div class="opts"><button data-k="f" data-v="tile" aria-pressed="true">Tile 1:1</button><button data-k="f" data-v="leader" aria-pressed="false">728×90</button><button data-k="f" data-v="mpu" aria-pressed="false">300×250</button><button data-k="f" data-v="hero" aria-pressed="false">Hero 16:9</button><button data-k="f" data-v="story" aria-pressed="false">Story 9:16</button></div></div>
+      <div><h4>03 · Headline</h4><div class="opts"><button data-k="h" data-v="PLAY NOW" aria-pressed="true">Play now</button><button data-k="h" data-v="NEW GAME" aria-pressed="false">New game</button><button data-k="h" data-v="OUT NOW" aria-pressed="false">Out now</button></div></div>
+      <div><h4>04 · Colour</h4><div class="opts"><button data-k="c" data-v="magenta" aria-pressed="true" aria-label="Magenta"><span class="sw" style="background:#FF2D8A"></span></button><button data-k="c" data-v="lime" aria-pressed="false" aria-label="Lime"><span class="sw" style="background:#C6FF3D"></span></button><button data-k="c" data-v="ink" aria-pressed="false" aria-label="Ink"><span class="sw" style="background:#0E0B1A;box-shadow:inset 0 0 0 1px #2E2547"></span></button></div></div>
+    </div>
+    <div>
+      <div class="stage"><div class="bprev f-tile" id="bprev"><img src="img/lucha-loca.webp" alt=""><div class="tx"><div class="hl">PLAY NOW</div><div class="gn">Lucha Loca</div></div><div class="ft"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><span>18+ · Play responsibly</span></div></div></div>
+      <div class="bx"><span class="mu" id="bcap">Lobby tile 1:1 · PNG</span><button class="btn btn-p" id="bexport">Export banner ↓</button></div>
+      <p class="mu" id="bnote" style="font-size:13px;margin-top:8px">Exports a full‑size PNG. Check each market’s ad rules before you run it.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="golive" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Live in <em>[X] days.</em></h2><p class="lead">From signature to spinning. One integration with the Slotify RGS, and every future release lands in your lobby on its own.</p></div>
+  <div class="g steps4">
+    <div class="card"><h3>Sign</h3><p class="mu">Contract and market list. We send sandbox keys the same day.</p></div>
+    <div class="card"><h3>Connect</h3><p class="mu">Hook your wallet to the Slotify RGS. Test every game in sandbox.</p></div>
+    <div class="card"><h3>Certify</h3><p class="mu">We match the right certified RTP variant and feature set to each of your markets.</p></div>
+    <div class="card"><h3>Go live</h3><p class="mu">Games hit your lobby. Every new release follows automatically.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Grab <em>everything.</em></h2><p class="lead">Everything you need to launch and market Slotify games. Partners get access after signing.</p></div>
+  <div class="g dl">
+    <a class="card" href="mailto:partners@slotify.com?subject=Game%20sheets"><span>PDF · per game</span><h3>Game sheets</h3><p class="mu">Paytables, features, RTP variants and maths for every title.</p></a>
+    <a class="card" href="mailto:partners@slotify.com?subject=Marketing%20kits"><span>ZIP · PNG · MP4</span><h3>Marketing kits</h3><p class="mu">Key art, lobby tiles, banners and trailers in every size.</p></a>
+    <a class="card" href="mailto:partners@slotify.com?subject=Certificates"><span>PDF · per market</span><h3>Certificates</h3><p class="mu">Lab certificates and RNG reports per game, per market.</p></a>
+    <a class="card" href="mailto:partners@slotify.com?subject=Integration%20docs"><span>Docs · sandbox</span><h3>Integration docs</h3><p class="mu">RGS API reference, wallet flows and a sandbox to test against.</p></a>
+    <a class="card" href="mailto:partners@slotify.com?subject=Demo%20embeds"><span>iframe · link</span><h3>Demo embeds</h3><p class="mu">Drop‑in demo code for any game, for your lobby or affiliates.</p></a>
+    <a class="card" href="brand.html"><span>ZIP · SVG · PDF</span><h3>Brand pack</h3><p class="mu">Slotify logos, colours, Dash and usage rules.</p></a>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w"><div class="cta">
+  <div class="stripes"></div>
+  <div style="position:relative"><h2>Let’s go live.</h2><p style="margin-top:18px;font-size:18px;font-weight:500;max-width:46ch">Book a call, get sandbox keys and see the games in your own lobby.</p>
+    <div class="btns"><a class="btn btn-k" href="mailto:partners@slotify.com">Book a demo call</a><a class="btn btn-o" href="mailto:partners@slotify.com">Email partners</a></div></div>
+  <div class="bun"><img src="img/dash-crossed.webp" alt="Dash with arms crossed"></div>
+</div></div></section>
+<script type="application/json" id="games-data">{"lucha-loca": {"s": "lucha-loca", "n": "Lucha Loca", "new": true, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["New release"], "img": "lucha-loca.webp", "d": "Masks on, belts up. The wildest wrestler in the ring is bringing the crowd, and the coins, to their feet."}, "lex-power-up": {"s": "lex-power-up", "n": "Lex Power Up", "new": false, "fam": "cascades", "spec": "6×5 · Cascades", "feats": ["Cascades", "Multipliers", "Bonus buy"], "img": "lex-power-up.webp", "d": "A bodybuilding llama scientist, an unstable reactor and Multiplier Orbs that stack all the way to 50,000x."}, "mortis-freakshow": {"s": "mortis-freakshow", "n": "Mortis Freakshow", "new": true, "fam": "inverted", "spec": "Inverted reels", "feats": ["Inverted reels", "Classic lines"], "img": "mortis-freakshow.webp", "d": "Step right up. The circus is in town and the reels spin upside down: wins land top to bottom."}, "dockside-diamonds": {"s": "dockside-diamonds", "n": "Dockside Diamonds", "new": false, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["10 lines", "Expanding wild", "Scatter pays"], "img": "dockside-diamonds.webp", "d": "Port Saltmouth, 1932. Fish by day, diamonds by night, and Bertha the octopus wrapping her arms around every win."}, "lex-fortune": {"s": "lex-fortune", "n": "Lex Fortune", "new": true, "fam": "lines", "spec": "10 lines", "feats": ["New release"], "img": "lex-fortune.webp", "d": "Lex is back: bigger biceps, brighter lights and a whole lot more gold raining down on the reels."}, "katanas-fortune-40": {"s": "katanas-fortune-40", "n": "Katana’s Fortune 40", "new": true, "fam": "lines", "spec": "40 lines", "feats": ["40 lines", "Classic lines"], "img": "katanas-fortune-40.webp", "d": "One blade, forty lines. A samurai storm of cherry blossoms, steel and fortune."}, "scarabs-secret": {"s": "scarabs-secret", "n": "Scarab’s Secret", "new": false, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["10 lines", "Book feature", "Free spins"], "img": "scarabs-secret.webp", "d": "Open the golden Book and it picks a secret symbol that can explode across whole reels, all the way to 50,000x."}, "six-feet-under": {"s": "six-feet-under", "n": "Six Feet Under", "new": true, "fam": "lines", "spec": "5×4", "feats": ["5×4", "Wild", "Scatter"], "img": "six-feet-under.webp", "d": "A grinning gravedigger, a constable who has seen too much and a graveyard full of buried loot."}}</script>
+</main>
+<footer><div class="stripes" style="opacity:.6"></div><div class="w" style="position:relative">
+<div class="top"><div><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><p class="mu" style="margin-top:16px;max-width:36ch">Original slots with attitude, and the Forge engine that builds them.</p></div>
+<div><h4>Play</h4><ul><li><a href="index.html#games">All games</a></li><li><a href="index.html#spin">Take a spin</a></li><li><a href="index.html#mechanics">Mechanics</a></li><li><a href="news.html">News</a></li></ul></div>
+<div><h4>Business</h4><ul><li><a href="operators.html">Operator hub</a></li><li><a href="operators.html#banners">Banner studio</a></li><li><a href="forge.html">Forge for studios</a></li><li><a href="brand.html">Brand pack</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="careers.html">Careers</a></li><li><a href="brand-guidelines.html">Brand guidelines</a></li><li><a href="mailto:hello@slotify.com">hello@slotify.com</a></li><li><a href="[LINKEDIN URL]">LinkedIn</a></li></ul></div></div>
+<div class="bot"><span class="age"><b>18+</b>Play responsibly. Real‑money play only at licensed casinos, where permitted by law.</span><span>© 2026 Slotify [LEGAL ENTITY]</span></div></div></footer>
+<script src="site.js"></script>
+</body>
+</html>

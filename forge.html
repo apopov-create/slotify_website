@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slotify Forge · Build a Slot Game in Days, No Code</title>
+<meta name="claude:search" content="Forge is the engine behind every Slotify slot. Certified maths, drag-and-drop art and built-in animation, so a studio can go from idea to a live slot in days. Part of the Slotify studio website: dark neon look with magenta logo and the Dash, the Bandit Bunny mascot.">
+<meta name="description" content="Forge is the engine behind every Slotify slot. Certified maths, drag-and-drop art and built-in animation, so a studio can go from idea to a live slot in days.">
+<link rel="canonical" href="https://www.slotify.com/forge.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Slotify"><meta property="og:title" content="Slotify Forge · Build a Slot Game in Days, No Code"><meta property="og:description" content="Forge is the engine behind every Slotify slot. Certified maths, drag-and-drop art and built-in animation, so a studio can go from idea to a live slot in days."><meta property="og:url" content="https://www.slotify.com/forge.html"><meta property="og:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slotify Forge · Build a Slot Game in Days, No Code"><meta name="twitter:description" content="Forge is the engine behind every Slotify slot. Certified maths, drag-and-drop art and built-in animation, so a studio can go from idea to a live slot in days."><meta name="twitter:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="theme-color" content="#0E0B1A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,700;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.fh{position:relative;overflow:hidden;padding:clamp(32px,6vw,88px) 0 clamp(48px,6vw,80px)}
+.fh .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.fh h1{font-size:clamp(52px,8vw,118px);line-height:.88}
+.fh .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fh .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.ed{background:#0B0816;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 40px 100px -40px color-mix(in srgb,var(--p) 60%,transparent);transform:perspective(1400px) rotateY(-8deg) rotateX(3deg)}
+.ed .tb{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font:600 12px Inter;color:var(--mu)}
+.ed .tb i{width:10px;height:10px;border-radius:50%;background:#2E2547;display:block}
+.ed .tb .lk{font-size:15px;margin-left:6px}
+.ed .tb b{margin-left:auto;background:var(--p);color:var(--ink);padding:5px 10px;border-radius:8px;font-size:11px}
+.ed .bd{display:grid;grid-template-columns:110px minmax(0,1fr) 120px;min-height:330px}
+.ed .side{border-right:1px solid var(--line);padding:12px;display:grid;gap:8px;align-content:start}
+.ed .side span{font:600 11px Inter;color:var(--mu);padding:8px;border-radius:8px}
+.ed .side span.on{background:var(--bg3);color:var(--tx);box-shadow:inset 3px 0 0 var(--p)}
+.ed .cv{display:grid;place-items:center;padding:16px;background:radial-gradient(circle at 50% 40%,#1d1233,#0B0816 70%)}
+.ed .cv img{border-radius:12px;max-height:280px;width:auto;border:2px solid color-mix(in srgb,var(--p) 60%,transparent)}
+.ed .props{border-left:1px solid var(--line);padding:12px;display:grid;gap:10px;align-content:start;font:600 11px Inter;color:var(--mu)}
+.ed .props div{height:8px;border-radius:6px;background:var(--bg3)}.ed .props div.p{background:var(--p);width:70%}.ed .props div.a{background:var(--a);width:45%}
+.mf{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mf .card b{font:italic 900 44px Archivo;color:var(--p);display:block;line-height:1;margin-bottom:18px}
+.big-st{font:italic 900 clamp(40px,7.4vw,108px)/.9 Archivo;text-transform:uppercase;letter-spacing:-.02em;text-wrap:balance}
+.big-st s{text-decoration:none;color:transparent;-webkit-text-stroke:2px var(--mu)}
+.big-st em{font-style:inherit;color:var(--p)}
+.stp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:stretch}
+#steps{display:grid;gap:10px}
+#steps button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;text-align:left;background:var(--bg2);border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;min-height:76px}
+#steps button small{font:800 12px Inter;letter-spacing:.08em;color:var(--mu)}
+#steps button span{font:italic 900 clamp(20px,2.2vw,28px)/1 Archivo;text-transform:uppercase}
+#steps button[aria-selected=true]{border-color:var(--p);background:color-mix(in srgb,var(--p) 12%,var(--bg2))}
+#steps button[aria-selected=true] small{color:var(--p)}
+.pn{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;gap:18px;align-content:start}
+.pn h3{font-size:clamp(28px,3vw,40px)}
+.pn .vis{border-radius:16px;background:var(--ink0);min-height:200px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:20px}
+.pn .vis .chip{font-size:15px;padding:10px 16px;color:var(--tx)}
+.pn .vis img{max-height:200px;border-radius:12px}
+.teams{grid-template-columns:repeat(3,minmax(0,1fr))}
+.flow{display:grid;gap:14px}
+.lane{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.lane .lab{width:9em;font:800 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.nd{padding:14px 18px;border-radius:14px;background:var(--bg2);border:1.5px solid var(--line);font:700 15px Inter;white-space:nowrap}
+.nd.f{border-color:var(--p);background:color-mix(in srgb,var(--p) 14%,var(--bg2))}
+.nd.o{border-color:var(--a)}
+.ar{color:var(--p);font:900 20px Inter}
+.ar.l{color:var(--a)}
+.legend{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px;font-size:14px;color:var(--mu)}
+.legend i{display:inline-block;width:22px;height:4px;border-radius:3px;margin-right:8px;vertical-align:middle;background:var(--p)}
+.legend i.l{background:var(--a)}
+.bo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center}
+.bo ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.bo li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.bo li b{font:italic 900 20px Archivo;text-transform:uppercase}
+.dash{background:#0B0816;border:1px solid var(--line);border-radius:22px;padding:20px;display:grid;gap:14px}
+.dash .kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dash .kp div{background:var(--bg2);border-radius:14px;padding:14px;font:600 12px Inter;color:var(--mu)}
+.dash .kp b{display:block;height:10px;border-radius:6px;background:var(--p);margin-top:12px;width:var(--w)}
+.dash .bars{display:flex;align-items:flex-end;gap:8px;height:150px;background:var(--bg2);border-radius:14px;padding:16px}
+.dash .bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(var(--p),color-mix(in srgb,var(--p) 40%,var(--bg3)));height:var(--h)}
+.dash .bars i:nth-child(3n){background:linear-gradient(var(--a),color-mix(in srgb,var(--a) 30%,var(--bg3)))}
+.dash .rows div{display:flex;justify-content:space-between;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);font:600 12px Inter;color:var(--mu)}
+.dash .rows div span:last-child{width:40%;height:8px;border-radius:6px;background:var(--bg3);align-self:center}
+.cmp{width:100%;border-collapse:collapse;font-size:16px}
+.cmp th,.cmp td{padding:18px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{font:800 13px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.cmp thead th:last-child{color:var(--p)}
+.cmp td:first-child{font:italic 900 18px Archivo;text-transform:uppercase}
+.cmp td:last-child{color:var(--tx);font-weight:600;background:color-mix(in srgb,var(--p) 8%,transparent)}
+.cmp td:nth-child(2){color:var(--mu)}
+.fs{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px}
+.fs .card h3{color:var(--a);margin-bottom:8px}
+@media(max-width:1000px){.mf,.fs{grid-template-columns:repeat(2,minmax(0,1fr))}.teams{grid-template-columns:1fr}}
+@media(max-width:860px){.fh .w,.stp,.bo{grid-template-columns:1fr}.ed{transform:none}.ed .bd{grid-template-columns:minmax(0,1fr)}.ed .side,.ed .props,.ed .tb>span{display:none}.ed .bd{min-height:0}}
+@media(max-width:600px){.mf,.fs{grid-template-columns:1fr}.lane .lab{width:100%}.cmp thead{display:none}.cmp tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.cmp td{border:0;padding:4px 0}.cmp td:nth-child(2)::before{content:"From scratch: ";color:var(--mu)}.cmp td:last-child{background:none}.cmp td:last-child::before{content:"Forge: ";color:var(--p)}}
+</style>
+<script>try{if(!sessionStorage.getItem('sfy-boot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('sfy-boot','1');document.documentElement.classList.add('booting');setTimeout(function(){document.documentElement.classList.remove('booting')},2700)}}catch(e){}</script>
+</head>
+<body>
+<div class="boot" aria-hidden="true"><div class="in"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-170" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-340" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-290" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-510" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-418" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-680" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-850" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-800" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-1020" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-928" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-170" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-120" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-340" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-248" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-510" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-680" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-630" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-850" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-758" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-1020" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-170" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-78" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-340" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-510" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-460" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-680" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-588" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-850" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-1020" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-970" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><i></i><small>Loading reels</small></div></div>
+<header class="nav" id="nav"><div class="w"><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><ul><li><a href="index.html#games">Games</a></li><li><a href="forge.html" aria-current=page>Forge</a></li><li><a href="operators.html">Operators</a></li><li><a href="news.html">News</a></li><li><a href="careers.html">Careers</a></li><li><a href="brand.html">Brand</a></li><li class="mcta"><a href="index.html#games">Play demos →</a></li></ul><a class="btn btn-p" href="index.html#games"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play demos</a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i></button></div></header>
+<main>
+<section class="fh scan"><div class="noise"></div><div class="stripes"></div><div class="glow" style="width:480px;height:480px;left:40%;top:10%;background:var(--p)"></div>
+<div class="w">
+  <div><span class="tag p">Slotify Forge</span><h1 style="margin-top:22px">From idea to a live slot <em>in days.</em></h1>
+    <p class="lead" style="margin-top:24px">The engine behind every Slotify slot. Modular, visual and simple enough that anyone on the team can build a game. No code needed.</p>
+    <div class="btns"><a class="btn btn-p" href="#studios">Get Forge for your studio</a><a class="btn btn-o" href="mailto:forge@slotify.com">Book a demo</a></div>
+    <div class="chips"><span class="chip">Modular</span><span class="chip">Drag &amp; drop</span><span class="chip">Certified maths</span><span class="chip">No code</span><span class="chip">Built‑in animation</span><span class="chip">B2B for studios</span></div></div>
+  <div class="ed" aria-hidden="true">
+    <div class="tb"><i></i><i></i><i></i><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><span>Forge · Lex Power Up</span><b>Release</b></div>
+    <div class="bd"><div class="side"><span class="on">Board</span><span>Symbols</span><span>Buttons</span><span>Intro</span><span>Wins</span><span>Features</span><span>Maths</span></div>
+      <div class="cv"><img src="img/lex-power-up.webp" alt=""></div>
+      <div class="props">Reel speed<div class="p"></div>Symbol scale<div class="a"></div>Anticipation<div class="p" style="width:55%"></div>Easing<div></div></div></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <p class="big-st glitch">Slots don’t take months because of the art. <s>They take months</s> because of <em>everything else.</em></p>
+  <p class="lead" style="margin-top:28px">Forge handles the maths, the code and the logic, so the team can focus on the game.</p>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>One engine. <em>Endless games.</em></h2><p class="lead">Same certified maths underneath, a brand new game on top. Click through the four steps.</p></div>
+  <div class="stp">
+    <div id="steps" role="tablist">
+      <button data-step="1" role="tab" aria-selected="true"><small>Step 01</small><span>Choose the model</span></button>
+      <button data-step="2" role="tab" aria-selected="false"><small>Step 02</small><span>Add the art</span></button>
+      <button data-step="3" role="tab" aria-selected="false"><small>Step 03</small><span>Animate</span></button>
+      <button data-step="4" role="tab" aria-selected="false"><small>Step 04</small><span>Release</span></button>
+    </div>
+    <div>
+      <div class="pn" data-panel="1"><h3>Choose the model</h3><p class="mu">Start from certified maths: classic lines, cascades and more. The rules, features and rhythm are already proven.</p><div class="vis"><span class="chip">Classic lines</span><span class="chip">Cascades</span><span class="chip">Multiways</span><span class="chip">Hold &amp; Spin</span><span class="tag">Certified</span></div></div>
+      <div class="pn hide" data-panel="2"><h3>Add the art</h3><p class="mu">Drop in symbols, backgrounds, frames and buttons. Forge slots them onto the board and the maths at once.</p><div class="vis"><img src="img/scarabs-secret.webp" alt="Scarab’s Secret game board" loading="lazy"></div></div>
+      <div class="pn hide" data-panel="3"><h3>Animate</h3><p class="mu">Reel stops, anticipation, symbol wins and intros, set with built‑in animation tools. No hand‑coded tweens.</p><div class="vis"><span class="chip">Reel stop</span><span class="chip">Anticipation</span><span class="chip">Symbol win</span><span class="chip">Intro</span><span class="chip">Transitions</span></div></div>
+      <div class="pn hide" data-panel="4"><h3>Release</h3><p class="mu">Preview on phone and desktop, pick the RTP variants per market, and ship to the RGS. Every edit after that is a quick change, not a new build.</p><div class="vis"><img src="img/portfolio-phones.webp" alt="Games on phones" loading="lazy"></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>How Forge <em>connects.</em></h2><p class="lead">Builders work in Forge; games and player data flow through the Slotify RGS to the operator and the player.</p></div>
+  <div class="card flow">
+    <div class="lane"><span class="lab">Build</span><span class="nd">Game designer</span><span class="ar">→</span><span class="nd f">Forge frontend</span><span class="ar">→</span><span class="nd f">Forge backend</span><span class="ar">←</span><span class="nd">Mathematician</span></div>
+    <div class="lane"><span class="lab">Deliver</span><span class="nd f">Forge backend</span><span class="ar">→</span><span class="nd">RGS</span><span class="ar">→</span><span class="nd">CDN</span></div>
+    <div class="lane"><span class="lab">Play</span><span class="nd">RGS</span><span class="ar l">⇄</span><span class="nd o">Operator back office</span><span class="ar l">⇄</span><span class="nd o">Operator</span><span class="ar l">⇄</span><span class="nd o">Player</span></div>
+    <div class="legend"><span><i></i>Build &amp; content flow</span><span><i class="l"></i>Game &amp; player data</span></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w bo">
+  <div><h2>One back office. <em>Total control.</em></h2>
+    <ul style="margin-top:28px"><li><b>Modern back office</b><span class="mu">Game configuration, preview and rapid edits in one place.</span></li><li><b>Promotions &amp; features</b><span class="mu">Features, promotions and bonuses, set centrally.</span></li><li><b>In‑depth reporting</b><span class="mu">Across one operator or many connected ones.</span></li><li><b>Logs &amp; players</b><span class="mu">Full game logs and a detailed player overview.</span></li><li><b>Secure admin</b><span class="mu">Administration and role management built in.</span></li></ul></div>
+  <div class="dash" aria-hidden="true">
+    <div class="kp"><div>Sessions<b style="--w:80%"></b></div><div>Releases<b style="--w:55%;background:var(--a)"></b></div><div>Promotions<b style="--w:68%"></b></div></div>
+    <div class="bars"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:85%"></i><i style="--h:74%"></i><i style="--h:92%"></i><i style="--h:80%"></i></div>
+    <div class="rows"><div><span>Lucha Loca · RTP variant</span><span></span></div><div><span>Mortis Freakshow · free rounds</span><span></span></div><div><span>Tournament · weekend</span><span></span></div></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Why <em>Forge.</em></h2><p class="lead">The same slot, two ways to build it.</p></div>
+  <div class="card" style="padding:8px 24px;overflow-x:auto"><table class="cmp">
+    <thead><tr><th></th><th>Building from scratch</th><th>Forge</th></tr></thead>
+    <tbody>
+      <tr><td>Maths</td><td>Built and tested per game</td><td>A growing library of certified maths</td></tr>
+      <tr><td>Team</td><td>Developers, mathematicians, designers, animators</td><td>Animators and designers</td></tr>
+      <tr><td>Time to release</td><td>Months</td><td>Days</td></tr>
+      <tr><td>Changes</td><td>New code every time</td><td>Drag and drop</td></tr>
+      <tr><td>Reuse</td><td>Every title starts from scratch</td><td>Every module reusable</td></tr>
+      <tr><td>Animation</td><td>Coded by hand</td><td>Built in, no code</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section class="sec" id="studios" style="padding-top:0"><div class="w"><div class="cta">
+  <div class="stripes"></div>
+  <div style="position:relative"><span class="tag" style="background:var(--ink);color:var(--a)">For studios</span><h2 style="margin-top:18px">Your studio. Powered by Forge.</h2><p style="margin-top:18px;font-size:18px;font-weight:500;max-width:48ch">Forge is offered B2B to smaller studios. Bring your designers; Forge brings the maths, the tools and the path to release.</p>
+    <div class="btns"><a class="btn btn-k" href="mailto:forge@slotify.com">Get Forge for your studio</a><a class="btn btn-o" href="mailto:forge@slotify.com">Book a Forge demo</a></div></div>
+  <div class="bun"><img src="img/dash-point.webp" alt="Dash pointing"></div>
+</div>
+</div></section>
+</main>
+<footer><div class="stripes" style="opacity:.6"></div><div class="w" style="position:relative">
+<div class="top"><div><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><p class="mu" style="margin-top:16px;max-width:36ch">Original slots with attitude, and the Forge engine that builds them.</p></div>
+<div><h4>Play</h4><ul><li><a href="index.html#games">All games</a></li><li><a href="index.html#spin">Take a spin</a></li><li><a href="index.html#mechanics">Mechanics</a></li><li><a href="news.html">News</a></li></ul></div>
+<div><h4>Business</h4><ul><li><a href="operators.html">Operator hub</a></li><li><a href="operators.html#banners">Banner studio</a></li><li><a href="forge.html">Forge for studios</a></li><li><a href="brand.html">Brand pack</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="careers.html">Careers</a></li><li><a href="brand-guidelines.html">Brand guidelines</a></li><li><a href="mailto:hello@slotify.com">hello@slotify.com</a></li><li><a href="[LINKEDIN URL]">LinkedIn</a></li></ul></div></div>
+<div class="bot"><span class="age"><b>18+</b>Play responsibly. Real‑money play only at licensed casinos, where permitted by law.</span><span>© 2026 Slotify [LEGAL ENTITY]</span></div></div></footer>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Slotify Forge", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "publisher": {"@type": "Organization", "name": "Slotify"}, "description": "Forge is the engine behind every Slotify slot. Certified maths, drag-and-drop art and built-in animation, so a studio can go from idea to a live slot in days."}</script>
+<script src="site.js"></script>
+</body>
+</html>

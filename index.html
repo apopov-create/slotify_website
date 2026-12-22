@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slotify · Original Slots with Attitude &amp; the Forge Engine</title>
+<meta name="claude:search" content="Play Slotify’s original slot games free in demo mode, meet Dash, our Bandit Bunny, and see Forge, the engine that builds a slot in days. Part of the Slotify studio website: dark neon look with magenta logo and the Dash, the Bandit Bunny mascot.">
+<meta name="description" content="Play Slotify’s original slot games free in demo mode, meet Dash, our Bandit Bunny, and see Forge, the engine that builds a slot in days.">
+<link rel="canonical" href="https://www.slotify.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Slotify"><meta property="og:title" content="Slotify · Original Slots with Attitude &amp; the Forge Engine"><meta property="og:description" content="Play Slotify’s original slot games free in demo mode, meet Dash, our Bandit Bunny, and see Forge, the engine that builds a slot in days."><meta property="og:url" content="https://www.slotify.com/"><meta property="og:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Slotify · Original Slots with Attitude &amp; the Forge Engine"><meta name="twitter:description" content="Play Slotify’s original slot games free in demo mode, meet Dash, our Bandit Bunny, and see Forge, the engine that builds a slot in days."><meta name="twitter:image" content="https://www.slotify.com/img/og-slotify.jpg">
+<meta name="theme-color" content="#0E0B1A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,700;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(calc(100svh - 72px),900px);display:grid;align-items:center;padding:clamp(24px,4vw,56px) 0}
+.hero .bgw{position:absolute;left:-2%;right:-2%;bottom:-4%;font:italic 900 clamp(120px,24vw,360px)/.8 Archivo;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--p) 30%,transparent);white-space:nowrap;pointer-events:none;user-select:none}
+.hero>.w{width:100%}.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;position:relative;z-index:2}
+.hg>div:first-child{container-type:inline-size}
+.kick{display:inline-flex;align-items:center;gap:10px;font:800 13px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--mu);margin-bottom:22px}
+.kick i{width:10px;height:10px;border-radius:50%;background:var(--a);box-shadow:0 0 12px var(--a);animation:blink 1.2s steps(2) infinite}
+.hero h1{font-size:min(150px,15.4cqw);line-height:.84}
+.hero h1 span{display:block}
+.hero .lead{margin-top:26px;max-width:44ch}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .age{margin-top:26px;font-size:13px;color:var(--mu)}
+.hv{position:relative;width:100%;max-width:560px;justify-self:center;aspect-ratio:.82}
+.hv .floor{position:absolute;left:10%;right:10%;bottom:0;height:14%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--p) 70%,transparent),transparent)}
+.hv .bw{position:absolute;left:14%;right:14%;bottom:3%;top:4%}
+.hv .bw img,.hv .bw .cy,.hv .bw .ly{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.hv .bw img{filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.hv .bw .cy,.hv .bw .ly{-webkit-mask:url(img/dash-peace.webp) bottom/contain no-repeat;mask:url(img/dash-peace.webp) bottom/contain no-repeat;clip-path:inset(50% 0 50% 0)}
+.hv .bw .cy{background:var(--cy);animation:gA 6.5s steps(1) 2.4s infinite}
+.hv .bw .ly{background:var(--a);animation:gB 6.5s steps(1) 2.4s infinite}
+.hv .bw img{animation:gM 6.5s steps(1) 2.4s infinite}
+.hv .fl{position:absolute;width:32%;border-radius:16px;overflow:hidden;border:3px solid var(--ink);box-shadow:0 20px 40px rgba(0,0,0,.5);animation:bob 6s ease-in-out infinite}
+.hv .fl img{display:block;width:100%}
+.hv .fl.a{left:-4%;top:46%;rotate:-9deg}.hv .fl.b{right:-4%;top:10%;rotate:8deg;animation-delay:-3s}
+@keyframes bob{50%{translate:0 -14px}}
+.hv .bubble{left:2%;top:6%;rotate:-5deg}
+.tick{z-index:3;position:relative}
+.gtop{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end;margin-bottom:28px}
+.games{grid-template-columns:repeat(4,minmax(0,1fr))}
+.spinw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.spinw .bun{max-width:250px;margin-top:28px}
+.slot{position:relative;background:radial-gradient(90% 60% at 50% 0%,#2a0f45,#0b0816 70%);border:1px solid var(--line);border-radius:28px;padding:clamp(14px,2vw,24px);--ch:clamp(52px,9vw,86px);overflow:hidden}
+.slot .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px;position:relative;z-index:2}
+.slot .top .lk{font-size:22px}
+.slot .top span{font:italic 900 16px Archivo;text-transform:uppercase;color:var(--a)}
+#reels{position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:#07050D;padding:8px;border-radius:18px;border:2px solid color-mix(in srgb,var(--p) 55%,transparent)}
+.rl{height:calc(var(--ch)*3);overflow:hidden;border-radius:12px;background:#120d22}
+.sy{height:var(--ch);display:grid;place-items:center;font:italic 900 calc(var(--ch)*.52) Archivo;line-height:1}
+.sy.wd{background:var(--p);margin:4px;height:calc(var(--ch) - 8px);border-radius:12px}
+.sy.wd .mk{width:62%}.sy.wd .mk rect,.sy.wd .mk polygon{fill:var(--ink)}
+.sy.ms svg{width:70%}
+.payl{position:absolute;left:4px;right:4px;top:50%;height:4px;margin-top:-2px;background:var(--a);box-shadow:0 0 16px var(--a);border-radius:4px;opacity:0;transition:opacity .2s;z-index:2}
+.won .payl{opacity:1}
+.won #reels{animation:bj .3s steps(2) 2}
+.sbar{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
+.sbar div{font:600 12px Inter;color:var(--mu);text-transform:uppercase;letter-spacing:.05em}
+.sbar b{display:block;font:700 22px Inter;color:var(--tx);letter-spacing:0;font-variant-numeric:tabular-nums;text-transform:none}
+.sbar .wv b{color:var(--a)}
+.mech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.mech div{padding:26px 24px 26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:baseline}
+.mech b{font:italic 900 15px Archivo;color:var(--p);grid-row:span 2}
+.mech h3{font-size:clamp(22px,2.2vw,30px)}
+.mech p{color:var(--mu);font-size:15px;grid-column:2}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.door{position:relative;overflow:hidden;border-radius:28px;padding:clamp(26px,3.4vw,44px);min-height:460px;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);background:var(--bg2);transition:border-color .25s,transform .25s}
+.door:hover{border-color:var(--p);transform:translateY(-4px)}
+.door.mag{background:var(--p);color:var(--ink);border-color:var(--p)}
+.door.mag .lead,.door.mag p{color:var(--ink)}
+.door h2{font-size:clamp(36px,4.4vw,62px);margin:16px 0 14px;position:relative;z-index:2}
+.door.mag h2 em{color:#fff}
+.door p{max-width:min(34ch,56%);position:relative;z-index:2}.door h2{max-width:62%}
+.door .go{margin-top:auto;position:relative;z-index:2;display:inline-flex;align-items:center;gap:10px;font:italic 900 18px Archivo;text-transform:uppercase}
+.door .go svg{width:16px;height:16px;fill:currentColor;transition:transform .2s}
+.door:hover .go svg{transform:translateX(6px)}
+.door .pic{position:absolute;right:-2%;bottom:-2%;width:42%;pointer-events:none}
+.door .pic.ph{width:62%;right:-8%;bottom:4%}
+.door .tag{position:relative;z-index:2;align-self:flex-start}
+.fq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.fq .bun{max-width:240px;margin-top:36px}.fq>div:first-child{container-type:inline-size}.fq h2{font-size:min(76px,15cqw)}
+@media(max-width:1080px){.games{grid-template-columns:repeat(3,minmax(0,1fr))}.mech{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hg,.spinw,.fq,.doors{grid-template-columns:1fr}.hero{min-height:0}.hv{max-width:400px}.games{grid-template-columns:repeat(2,minmax(0,1fr))}.spinw .bun,.fq .bun{display:none}.door{min-height:420px}.door h2{max-width:70%}}
+@media(max-width:560px){.mech{grid-template-columns:1fr}.games{gap:10px}.gc .bd{padding:10px 12px 12px}.gc .bd h3{font-size:17px}#reels{gap:3px;padding:5px}.door .pic{width:48%}}
+</style>
+<script>try{if(!sessionStorage.getItem('sfy-boot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('sfy-boot','1');document.documentElement.classList.add('booting');setTimeout(function(){document.documentElement.classList.remove('booting')},2700)}}catch(e){}</script>
+</head>
+<body>
+<div class="boot" aria-hidden="true"><div class="in"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-170" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-340" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-290" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-510" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-418" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-680" width="34" height="130" rx="13"/><rect class="gh" x="72" y="-850" width="34" height="38" rx="13"/><rect class="gh" x="72" y="-800" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-1020" width="34" height="80" rx="13"/><rect class="gh" x="72" y="-928" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-170" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-120" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-340" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-248" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-510" width="34" height="130" rx="13"/><rect class="gh" x="115" y="-680" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-630" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-850" width="34" height="80" rx="13"/><rect class="gh" x="115" y="-758" width="34" height="38" rx="13"/><rect class="gh" x="115" y="-1020" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-170" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-78" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-340" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-510" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-460" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-680" width="34" height="80" rx="13"/><rect class="gh" x="158" y="-588" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-850" width="34" height="130" rx="13"/><rect class="gh" x="158" y="-1020" width="34" height="38" rx="13"/><rect class="gh" x="158" y="-970" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><i></i><small>Loading reels</small></div></div>
+<header class="nav" id="nav"><div class="w"><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><ul><li><a href="index.html#games" aria-current=page>Games</a></li><li><a href="forge.html">Forge</a></li><li><a href="operators.html">Operators</a></li><li><a href="news.html">News</a></li><li><a href="careers.html">Careers</a></li><li><a href="brand.html">Brand</a></li><li class="mcta"><a href="index.html#games">Play demos →</a></li></ul><a class="btn btn-p" href="index.html#games"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play demos</a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i></button></div></header>
+<main>
+<section class="hero scan">
+  <div class="stripes"></div><div class="noise"></div><div class="glow" style="width:560px;height:560px;right:-120px;top:60px;background:var(--p)"></div>
+  <div class="bgw" aria-hidden="true">SLOTIFY</div>
+  <div class="w hg">
+    <div>
+      <div class="kick"><i></i>Online slot studio</div>
+      <h1 data-gx="5"><span>Slots</span><span>with</span><span><em>attitude.</em></span></h1>
+      <p class="lead">Original games, a bunny in lime sneakers and an engine that builds a slot in days. Play any of them free, right now.</p>
+      <div class="btns"><a class="btn btn-p" href="#games"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play the games</a><a class="btn btn-o" href="operators.html">For operators</a></div>
+      <p class="age"><span class="age"><b>18+</b>Free demos use virtual credits. Play responsibly.</span></p>
+    </div>
+    <div class="hv" aria-hidden="true">
+      <div class="floor"></div>
+      <div class="fl a"><img src="img/lucha-loca.webp" alt=""></div>
+      <div class="fl b"><img src="img/mortis-freakshow.webp" alt=""></div>
+      <div class="bw"><span class="cy"></span><span class="ly"></span><img src="img/dash-peace.webp" alt=""></div>
+      <div class="bubble">Blink and you’ll miss me.</div>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div><span>Classic lines</span><span>Cascades</span><span>Multiways</span><span>Hold &amp; Spin</span><span>Inverted reels</span><span>Free spins</span><span>Provider jackpots</span><span>Tournaments</span><span>Classic lines</span><span>Cascades</span><span>Multiways</span><span>Hold &amp; Spin</span><span>Inverted reels</span><span>Free spins</span><span>Provider jackpots</span><span>Tournaments</span></div></div>
+
+<section class="sec" id="games"><div class="w">
+  <div class="gtop"><h2>Pick a <em>world.</em></h2><div class="filters" data-for="glist" role="group" aria-label="Filter games"><button data-f="all" aria-pressed="true">All</button><button data-f="new" aria-pressed="false">New</button><button data-f="lines" aria-pressed="false">Classic lines</button><button data-f="cascades" aria-pressed="false">Cascades</button><button data-f="inverted" aria-pressed="false">Inverted reels</button></div></div>
+  <div class="g games" id="glist"><article class="gc" data-tags="all lines new"><div class="art"><span class="tag">New</span><img src="img/lucha-loca.webp" alt="Lucha Loca key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Lucha Loca</h3><span class="meta">5×3 · 10 lines</span></div><button class="hit" data-game="lucha-loca" aria-label="Play Lucha Loca demo"></button></article><article class="gc" data-tags="all cascades"><div class="art"><img src="img/lex-power-up.webp" alt="Lex Power Up key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Lex Power Up</h3><span class="meta">6×5 · Cascades</span></div><button class="hit" data-game="lex-power-up" aria-label="Play Lex Power Up demo"></button></article><article class="gc" data-tags="all inverted new"><div class="art"><span class="tag">New</span><img src="img/mortis-freakshow.webp" alt="Mortis Freakshow key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Mortis Freakshow</h3><span class="meta">Inverted reels</span></div><button class="hit" data-game="mortis-freakshow" aria-label="Play Mortis Freakshow demo"></button></article><article class="gc" data-tags="all lines"><div class="art"><img src="img/dockside-diamonds.webp" alt="Dockside Diamonds key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Dockside Diamonds</h3><span class="meta">5×3 · 10 lines</span></div><button class="hit" data-game="dockside-diamonds" aria-label="Play Dockside Diamonds demo"></button></article><article class="gc" data-tags="all lines new"><div class="art"><span class="tag">New</span><img src="img/lex-fortune.webp" alt="Lex Fortune key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Lex Fortune</h3><span class="meta">10 lines</span></div><button class="hit" data-game="lex-fortune" aria-label="Play Lex Fortune demo"></button></article><article class="gc" data-tags="all lines new"><div class="art"><span class="tag">New</span><img src="img/katanas-fortune-40.webp" alt="Katana’s Fortune 40 key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Katana’s Fortune 40</h3><span class="meta">40 lines</span></div><button class="hit" data-game="katanas-fortune-40" aria-label="Play Katana’s Fortune 40 demo"></button></article><article class="gc" data-tags="all lines"><div class="art"><img src="img/scarabs-secret.webp" alt="Scarab’s Secret key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Scarab’s Secret</h3><span class="meta">5×3 · 10 lines</span></div><button class="hit" data-game="scarabs-secret" aria-label="Play Scarab’s Secret demo"></button></article><article class="gc" data-tags="all lines new"><div class="art"><span class="tag">New</span><img src="img/six-feet-under.webp" alt="Six Feet Under key art" loading="lazy"><span class="pl" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></span></div><div class="bd"><h3>Six Feet Under</h3><span class="meta">5×4</span></div><button class="hit" data-game="six-feet-under" aria-label="Play Six Feet Under demo"></button></article></div>
+</div></section>
+
+<section class="sec" id="spin" style="padding-top:0"><div class="w spinw">
+  <div><h2>Take a <em>spin.</em></h2><p class="lead" style="margin-top:20px">Five reels, a neon spin button and Dash’s mask hiding in the symbols. Play money only.</p>
+    <div class="bun"><img src="img/dash-lever.webp" alt="Dash sneaking"></div></div>
+  <div class="slot scan" id="slot">
+    <div class="top"><span class="lk"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></span><span>Bandit demo</span></div>
+    <div id="reels"><div class="payl"></div></div>
+    <div class="sbar"><div>Balance<b id="bal">1,000.00</b></div><button class="spin" id="spinBtn" aria-label="Spin"></button><div class="wv" style="text-align:right">Win<b id="win">0.00</b></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="mechanics" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Under <em>the reels.</em></h2><p class="lead">Themes win the click. Mechanics keep the player.</p></div>
+  <div class="mech">
+    <div><b>01</b><h3>Classic lines</h3><p>5, 10 and 40 paylines, expanding wilds, multipliers.</p></div>
+    <div><b>02</b><h3>Cascades</h3><p>Wins clear, symbols fall, chains build in one spin.</p></div>
+    <div><b>03</b><h3>Multiways</h3><p>Any position on adjacent reels, no fixed lines.</p></div>
+    <div><b>04</b><h3>Hold &amp; Spin</h3><p>Bonus symbols lock, every hit resets the respins.</p></div>
+    <div><b>05</b><h3>Inverted reels</h3><p>Mortis spins upside down: wins land top to bottom.</p></div>
+    <div><b>06</b><h3>Player tools</h3><p>Jackpots, free rounds, tournaments and prize drops.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w doors">
+  <a class="door mag" href="operators.html"><span class="tag" style="background:var(--ink);color:var(--a)">Operators</span><h2>Your lobby. <em>Just louder.</em></h2><p>One RGS integration, every release lands on its own. Plus a banner studio to sell it all.</p><span class="go">Operator hub <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 5h7.5L5.5 2 6.9.6 12 6l-5.1 5.4L5.5 10l3-3H1z"/></svg></span><img class="pic" src="img/dash-crossed.webp" alt="" loading="lazy"></a>
+  <a class="door" href="forge.html"><span class="tag p">Studios</span><h2>Build it <em>in Forge.</em></h2><p class="mu">The engine behind every Slotify game. Certified maths, drag‑and‑drop art, no code. Now open B2B.</p><span class="go" style="color:var(--p)">Meet Forge <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 5h7.5L5.5 2 6.9.6 12 6l-5.1 5.4L5.5 10l3-3H1z"/></svg></span><img class="pic ph" src="img/portfolio-phones.webp" alt="" loading="lazy"></a>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w fq">
+  <div><h2>Good <em>questions.</em></h2><div class="bun"><img src="img/dash-point.webp" alt="Dash pointing"></div></div>
+  <div class="faq"><details><summary>Are Slotify demos free to play?</summary><p>Yes. Every game on this site can be played in demo mode for free, with no account and no deposit. Demo play uses virtual credits only.</p></details><details><summary>Can I play on my phone?</summary><p>Every Slotify game is built mobile‑first, so it runs smoothly in your phone’s browser. No download needed.</p></details><details><summary>What does RTP mean?</summary><p>RTP (Return to Player) is the share of all bets a game pays back over millions of spins. It describes the long‑term average, not what happens in a single session.</p></details><details><summary>What is volatility?</summary><p>Volatility describes how wins are shaped. Low‑volatility games pay smaller amounts more often; high‑volatility games pay less often, but the amounts can be much bigger.</p></details><details><summary>Where can I play for real money?</summary><p>Slotify games are available at licensed online casinos that partner with us. Real‑money play is for adults 18+ only, where permitted by local law. Please play responsibly.</p></details><details><summary>Who is the bunny?</summary><p>That’s Dash, the Bandit Bunny. He steals the spotlight and nothing else. Blink and you’ll miss him.</p></details></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="w"><div class="cta scan">
+  <div class="stripes"></div>
+  <div style="position:relative;z-index:2"><h2>Blink and you’ll miss him.</h2><p style="margin-top:18px;font-size:18px;font-weight:500;max-width:44ch">New games every season, free to play the day they drop.</p>
+    <div class="btns"><a class="btn btn-k" href="#games"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play the games</a><a class="btn btn-o" href="news.html">What’s new</a></div></div>
+  <div class="bun" style="z-index:2"><img src="img/dash-fists.webp" alt="Dash cheering"></div>
+</div></div></section>
+
+<dialog id="gdlg" aria-label="Game details"><div class="mdl"><div class="art gi"><img src="" alt=""></div><div class="bd"><button class="x" aria-label="Close">✕</button><span class="meta mu" style="font-weight:600;font-size:14px"></span><h3 style="font-size:clamp(30px,4vw,44px)"></h3><p class="d mu"></p><div class="feats" style="display:flex;flex-wrap:wrap;gap:6px"></div><a class="btn btn-p go" href="#"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play demo</a><span class="age mu" style="font-size:13px"><b>18+</b>Demo play uses virtual credits only.</span></div></div></dialog>
+<script type="application/json" id="games-data">{"lucha-loca": {"s": "lucha-loca", "n": "Lucha Loca", "new": true, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["New release"], "img": "lucha-loca.webp", "d": "Masks on, belts up. The wildest wrestler in the ring is bringing the crowd, and the coins, to their feet."}, "lex-power-up": {"s": "lex-power-up", "n": "Lex Power Up", "new": false, "fam": "cascades", "spec": "6×5 · Cascades", "feats": ["Cascades", "Multipliers", "Bonus buy"], "img": "lex-power-up.webp", "d": "A bodybuilding llama scientist, an unstable reactor and Multiplier Orbs that stack all the way to 50,000x."}, "mortis-freakshow": {"s": "mortis-freakshow", "n": "Mortis Freakshow", "new": true, "fam": "inverted", "spec": "Inverted reels", "feats": ["Inverted reels", "Classic lines"], "img": "mortis-freakshow.webp", "d": "Step right up. The circus is in town and the reels spin upside down: wins land top to bottom."}, "dockside-diamonds": {"s": "dockside-diamonds", "n": "Dockside Diamonds", "new": false, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["10 lines", "Expanding wild", "Scatter pays"], "img": "dockside-diamonds.webp", "d": "Port Saltmouth, 1932. Fish by day, diamonds by night, and Bertha the octopus wrapping her arms around every win."}, "lex-fortune": {"s": "lex-fortune", "n": "Lex Fortune", "new": true, "fam": "lines", "spec": "10 lines", "feats": ["New release"], "img": "lex-fortune.webp", "d": "Lex is back: bigger biceps, brighter lights and a whole lot more gold raining down on the reels."}, "katanas-fortune-40": {"s": "katanas-fortune-40", "n": "Katana’s Fortune 40", "new": true, "fam": "lines", "spec": "40 lines", "feats": ["40 lines", "Classic lines"], "img": "katanas-fortune-40.webp", "d": "One blade, forty lines. A samurai storm of cherry blossoms, steel and fortune."}, "scarabs-secret": {"s": "scarabs-secret", "n": "Scarab’s Secret", "new": false, "fam": "lines", "spec": "5×3 · 10 lines", "feats": ["10 lines", "Book feature", "Free spins"], "img": "scarabs-secret.webp", "d": "Open the golden Book and it picks a secret symbol that can explode across whole reels, all the way to 50,000x."}, "six-feet-under": {"s": "six-feet-under", "n": "Six Feet Under", "new": true, "fam": "lines", "spec": "5×4", "feats": ["5×4", "Wild", "Scatter"], "img": "six-feet-under.webp", "d": "A grinning gravedigger, a constable who has seen too much and a graveyard full of buried loot."}}</script>
+</main>
+<footer><div class="stripes" style="opacity:.6"></div><div class="w" style="position:relative">
+<div class="top"><div><a class="lk" href="index.html" aria-label="Slotify home"><svg class="mk" viewBox="0 0 196 130" aria-hidden="true"><g class="sp"><polygon points="22,51 53,48.5 53,55.5 22,53"/><polygon points="4,69 48,66.5 48,73.5 4,71"/><polygon points="16,87 43,84.5 43,91.5 16,89"/></g><g transform="skewX(-14)"><g class="c c1"><rect x="72" y="0" width="34" height="80" rx="13"/><rect x="72" y="92" width="34" height="38" rx="13"/></g><g class="c c2"><rect x="115" y="0" width="34" height="130" rx="13"/></g><g class="c c3"><rect x="158" y="0" width="34" height="38" rx="13"/><rect x="158" y="50" width="34" height="80" rx="13"/></g></g></svg><span class="wm">SLOTIFY</span></a><p class="mu" style="margin-top:16px;max-width:36ch">Original slots with attitude, and the Forge engine that builds them.</p></div>
+<div><h4>Play</h4><ul><li><a href="index.html#games">All games</a></li><li><a href="index.html#spin">Take a spin</a></li><li><a href="index.html#mechanics">Mechanics</a></li><li><a href="news.html">News</a></li></ul></div>
+<div><h4>Business</h4><ul><li><a href="operators.html">Operator hub</a></li><li><a href="operators.html#banners">Banner studio</a></li><li><a href="forge.html">Forge for studios</a></li><li><a href="brand.html">Brand pack</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="careers.html">Careers</a></li><li><a href="brand-guidelines.html">Brand guidelines</a></li><li><a href="mailto:hello@slotify.com">hello@slotify.com</a></li><li><a href="[LINKEDIN URL]">LinkedIn</a></li></ul></div></div>
+<div class="bot"><span class="age"><b>18+</b>Play responsibly. Real‑money play only at licensed casinos, where permitted by law.</span><span>© 2026 Slotify [LEGAL ENTITY]</span></div></div></footer>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Slotify", "url": "https://www.slotify.com", "logo": "https://www.slotify.com/favicon.svg", "email": "hello@slotify.com"}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Slotify", "url": "https://www.slotify.com"}, {"@context": "https://schema.org", "@type": "ItemList", "name": "Slotify games", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "VideoGame", "name": "Lucha Loca", "description": "Masks on, belts up. The wildest wrestler in the ring is bringing the crowd, and the coins, to their feet.", "image": "https://www.slotify.com/img/lucha-loca.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "VideoGame", "name": "Lex Power Up", "description": "A bodybuilding llama scientist, an unstable reactor and Multiplier Orbs that stack all the way to 50,000x.", "image": "https://www.slotify.com/img/lex-power-up.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "VideoGame", "name": "Mortis Freakshow", "description": "Step right up. The circus is in town and the reels spin upside down: wins land top to bottom.", "image": "https://www.slotify.com/img/mortis-freakshow.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "VideoGame", "name": "Dockside Diamonds", "description": "Port Saltmouth, 1932. Fish by day, diamonds by night, and Bertha the octopus wrapping her arms around every win.", "image": "https://www.slotify.com/img/dockside-diamonds.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "VideoGame", "name": "Lex Fortune", "description": "Lex is back: bigger biceps, brighter lights and a whole lot more gold raining down on the reels.", "image": "https://www.slotify.com/img/lex-fortune.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "VideoGame", "name": "Katana’s Fortune 40", "description": "One blade, forty lines. A samurai storm of cherry blossoms, steel and fortune.", "image": "https://www.slotify.com/img/katanas-fortune-40.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "VideoGame", "name": "Scarab’s Secret", "description": "Open the golden Book and it picks a secret symbol that can explode across whole reels, all the way to 50,000x.", "image": "https://www.slotify.com/img/scarabs-secret.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "VideoGame", "name": "Six Feet Under", "description": "A grinning gravedigger, a constable who has seen too much and a graveyard full of buried loot.", "image": "https://www.slotify.com/img/six-feet-under.webp", "gamePlatform": "Web browser", "publisher": "Slotify"}}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Slotify demos free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every game on this site can be played in demo mode for free, with no account and no deposit. Demo play uses virtual credits only."}}, {"@type": "Question", "name": "Can I play on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Every Slotify game is built mobile‑first, so it runs smoothly in your phone’s browser. No download needed."}}, {"@type": "Question", "name": "What does RTP mean?", "acceptedAnswer": {"@type": "Answer", "text": "RTP (Return to Player) is the share of all bets a game pays back over millions of spins. It describes the long‑term average, not what happens in a single session."}}, {"@type": "Question", "name": "What is volatility?", "acceptedAnswer": {"@type": "Answer", "text": "Volatility describes how wins are shaped. Low‑volatility games pay smaller amounts more often; high‑volatility games pay less often, but the amounts can be much bigger."}}, {"@type": "Question", "name": "Where can I play for real money?", "acceptedAnswer": {"@type": "Answer", "text": "Slotify games are available at licensed online casinos that partner with us. Real‑money play is for adults 18+ only, where permitted by local law. Please play responsibly."}}, {"@type": "Question", "name": "Who is the bunny?", "acceptedAnswer": {"@type": "Answer", "text": "That’s Dash, the Bandit Bunny. He steals the spotlight and nothing else. Blink and you’ll miss him."}}]}]</script>
+<script src="site.js"></script>
+</body>
+</html>
